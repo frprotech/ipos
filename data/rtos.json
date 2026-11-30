@@ -1,9 +1,19 @@
 {
-  "updated_at": "2026-11-29T20:57:49+00:00",
+  "updated_at": "2026-11-30T09:04:22+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "ASX",
+      "old_name": "Accelerate Resources Limited",
+      "old_ticker": "AX8",
+      "new_name": "Mango Metals Limited",
+      "new_ticker": "MNO",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-01",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
     {
       "exchange": "ASX",
       "old_name": "Aeeris Ltd",
@@ -5993,16 +6003,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-01",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=307465&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "First American Uranium Inc",
-      "new_ticker": "NIOB",
-      "change_type": "Name Change",
-      "date": "2025-11-29",
-      "source": "https://thecse.com/bulletin/2025-1129-name-change-first-american-uranium-inc-niob"
     }
   ]
 }
