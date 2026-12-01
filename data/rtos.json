@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:04:22+00:00",
+  "updated_at": "2026-12-01T03:14:32+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -83,6 +83,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-11-24",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "IPFX Pubco, Inc.",
+      "old_ticker": "",
+      "new_name": "Quantum Space, Inc.",
+      "new_ticker": "QSPC",
+      "change_type": "Name Change",
+      "date": "2026-11-23",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002145371&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -466,16 +476,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Brera Holdings PLC",
-      "old_ticker": "",
-      "new_name": "Solmate Infrastructure PLC",
-      "new_ticker": "SLMT",
-      "change_type": "Name Change",
-      "date": "2026-10-26",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001939965&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Laser Photonics Corp",
       "old_ticker": "",
       "new_name": "LASE Corp.",
@@ -483,6 +483,16 @@
       "change_type": "Name Change",
       "date": "2026-10-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807887&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Brera Holdings PLC",
+      "old_ticker": "",
+      "new_name": "Solmate Infrastructure PLC",
+      "new_ticker": "SLMT",
+      "change_type": "Name Change",
+      "date": "2026-10-26",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001939965&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -2366,16 +2376,6 @@
     },
     {
       "exchange": "NYSE",
-      "old_name": "MFS MULTIMARKET INCOME TRUST",
-      "old_ticker": "",
-      "new_name": "ABERDEEN MULTI-MARKET INCOME FUND",
-      "new_ticker": "MMT",
-      "change_type": "Name Change",
-      "date": "2026-06-18",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000809173&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
       "old_name": "Skillz Inc.",
       "old_ticker": "",
       "new_name": "Firy Inc.",
@@ -2383,6 +2383,16 @@
       "change_type": "Name Change",
       "date": "2026-06-18",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801661&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "MFS MULTIMARKET INCOME TRUST",
+      "old_ticker": "",
+      "new_name": "ABERDEEN MULTI-MARKET INCOME FUND",
+      "new_ticker": "MMT",
+      "change_type": "Name Change",
+      "date": "2026-06-18",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000809173&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -4916,16 +4926,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "PAINREFORM LTD.",
-      "old_ticker": "",
-      "new_name": "PRF Technologies Ltd.",
-      "new_ticker": "PRFX",
-      "change_type": "Name Change",
-      "date": "2026-01-20",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801834&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "SAFE & GREEN HOLDINGS CORP.",
       "old_ticker": "",
       "new_name": "OLENOX INDUSTRIES INC.",
@@ -4933,6 +4933,16 @@
       "change_type": "Name Change",
       "date": "2026-01-20",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001023994&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "PAINREFORM LTD.",
+      "old_ticker": "",
+      "new_name": "PRF Technologies Ltd.",
+      "new_ticker": "PRFX",
+      "change_type": "Name Change",
+      "date": "2026-01-20",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801834&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -5136,16 +5146,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Sunrise New Energy Co., Ltd.",
-      "old_ticker": "",
-      "new_name": "E-Power Inc.",
-      "new_ticker": "EPOW",
-      "change_type": "Name Change",
-      "date": "2026-01-07",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "FIBROGEN INC",
       "old_ticker": "",
       "new_name": "KYNTRA BIO, INC.",
@@ -5153,6 +5153,16 @@
       "change_type": "Name Change",
       "date": "2026-01-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Sunrise New Energy Co., Ltd.",
+      "old_ticker": "",
+      "new_name": "E-Power Inc.",
+      "new_ticker": "EPOW",
+      "change_type": "Name Change",
+      "date": "2026-01-07",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
     },
     {
       "exchange": "CSE",
@@ -5203,16 +5213,6 @@
       "change_type": "Name Change",
       "date": "2025-12-31",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002082866&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "OWENS & MINOR INC/VA/",
-      "old_ticker": "ACH",
-      "new_name": "ACCENDRA HEALTH INC/VA/",
-      "new_ticker": "ACCH",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-31",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000075252&type=8-K"
     },
     {
       "exchange": "TSXV",
