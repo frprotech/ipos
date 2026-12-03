@@ -766,5 +766,26 @@
       "symbol_was": "HYLQ",
       "effective_on": "2026-12-01"
     }
+  ],
+  "SEAG.X": [
+    {
+      "name_was": "Seahawk Ventures Inc.",
+      "symbol_was": "",
+      "effective_on": "2026-12-02"
+    }
+  ],
+  "HYPE": [
+    {
+      "name_was": "Hyper Bit Technologies Ltd.",
+      "symbol_was": "",
+      "effective_on": "2026-12-03"
+    }
+  ],
+  "THOR": [
+    {
+      "name_was": "",
+      "symbol_was": "MAGA",
+      "effective_on": "2026-12-03"
+    }
   ]
 }
