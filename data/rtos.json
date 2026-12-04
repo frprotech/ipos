@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:11:58+00:00",
+  "updated_at": "2026-12-04T21:13:50+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -86,16 +86,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Inflection Point Acquisition Corp. VII",
-      "old_ticker": "IPXGU",
-      "new_name": "Elroy Air, Inc.",
-      "new_ticker": "IPXG",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "FingerMotion, Inc.",
       "old_ticker": "FNGR",
       "new_name": "BLUEFLARE, INC.",
@@ -103,6 +93,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001602409&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Inflection Point Acquisition Corp. VII",
+      "old_ticker": "IPXGU",
+      "new_name": "Elroy Air, Inc.",
+      "new_ticker": "IPXG",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -416,16 +416,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Ohmyhome Ltd",
-      "old_ticker": "",
-      "new_name": "Ohmyswift Ltd",
-      "new_ticker": "OMH",
-      "change_type": "Name Change",
-      "date": "2026-11-09",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944902&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "JAB Acquisition Corp I",
       "old_ticker": "ATLQR",
       "new_name": "Atlantic Acquisition Corp I",
@@ -433,6 +423,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-11-09",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002128739&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Ohmyhome Ltd",
+      "old_ticker": "",
+      "new_name": "Ohmyswift Ltd",
+      "new_ticker": "OMH",
+      "change_type": "Name Change",
+      "date": "2026-11-09",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944902&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -906,16 +906,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Karman Line Acquisition Corp.",
-      "old_ticker": "XTERU",
-      "new_name": "Xterax Corp II",
-      "new_ticker": "XTER",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-01",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002134856&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Aureus Greenway Holdings Inc",
       "old_ticker": "",
       "new_name": "Powerus Corp",
@@ -923,6 +913,16 @@
       "change_type": "Name Change",
       "date": "2026-10-01",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002009312&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Karman Line Acquisition Corp.",
+      "old_ticker": "XTERU",
+      "new_name": "Xterax Corp II",
+      "new_ticker": "XTER",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-10-01",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002134856&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -1336,16 +1336,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Columbus Circle Capital Corp II",
-      "old_ticker": "IPXGU",
-      "new_name": "Elroy Air, Inc.",
-      "new_ticker": "IPXG",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-26",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Senmiao Technology Ltd",
       "old_ticker": "",
       "new_name": "Valor Energy Inc",
@@ -1373,6 +1363,16 @@
       "change_type": "Name Change",
       "date": "2026-08-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001735556&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Columbus Circle Capital Corp II",
+      "old_ticker": "IPXGU",
+      "new_name": "Elroy Air, Inc.",
+      "new_ticker": "IPXG",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-08-26",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -1766,16 +1766,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "WAVE Life Sciences Ltd.",
-      "old_ticker": "",
-      "new_name": "Wave Life Sciences, Inc.",
-      "new_ticker": "WVE",
-      "change_type": "Name Change",
-      "date": "2026-07-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631574&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Tevogen Bio Holdings Inc.",
       "old_ticker": "TVGNW",
       "new_name": "Tevogen Inc.",
@@ -1783,6 +1773,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-07-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860871&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "WAVE Life Sciences Ltd.",
+      "old_ticker": "",
+      "new_name": "Wave Life Sciences, Inc.",
+      "new_ticker": "WVE",
+      "change_type": "Name Change",
+      "date": "2026-07-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631574&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -3086,16 +3086,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "GCI Liberty, Inc.",
-      "old_ticker": "",
-      "new_name": "Liberty Capital Corp/NV",
-      "new_ticker": "GLIBA",
-      "change_type": "Name Change",
-      "date": "2026-05-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002057463&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Bleichroeder Acquisition 2 France",
       "old_ticker": "PSQLW",
       "new_name": "Pasqal Holding SA",
@@ -3103,6 +3093,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-05-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002119292&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "GCI Liberty, Inc.",
+      "old_ticker": "",
+      "new_name": "Liberty Capital Corp/NV",
+      "new_ticker": "GLIBA",
+      "change_type": "Name Change",
+      "date": "2026-05-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002057463&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -3456,16 +3456,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Capstone Green Energy Holdings, Inc.",
-      "old_ticker": "",
-      "new_name": "Capstone Energy Plus, Inc.",
-      "new_ticker": "CEPL",
-      "change_type": "Name Change",
-      "date": "2026-04-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009759&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Viewbix Inc.",
       "old_ticker": "",
       "new_name": "QUANTUM X LABS INC.",
@@ -3473,6 +3463,16 @@
       "change_type": "Name Change",
       "date": "2026-04-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797542&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Capstone Green Energy Holdings, Inc.",
+      "old_ticker": "",
+      "new_name": "Capstone Energy Plus, Inc.",
+      "new_ticker": "CEPL",
+      "change_type": "Name Change",
+      "date": "2026-04-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009759&type=8-K"
     },
     {
       "exchange": "NYSE",
