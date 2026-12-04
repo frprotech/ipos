@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-03T08:19:30+00:00",
+  "updated_at": "2026-12-04T08:11:58+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "ASX",
+      "old_name": "Discovery Alaska Limited",
+      "old_ticker": "DAF",
+      "new_name": "Discovery Resources Ltd",
+      "new_ticker": "DAF",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-08",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
+    {
+      "exchange": "ASX",
+      "old_name": "Recharge Metals Limited",
+      "old_ticker": "REC",
+      "new_name": "Hornet Minerals Ltd",
+      "new_ticker": "HN8",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-08",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
     {
       "exchange": "ASX",
       "old_name": "Powerhouse Ventures Limited",
@@ -63,6 +83,26 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-03",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Inflection Point Acquisition Corp. VII",
+      "old_ticker": "IPXGU",
+      "new_name": "Elroy Air, Inc.",
+      "new_ticker": "IPXG",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "FingerMotion, Inc.",
+      "old_ticker": "FNGR",
+      "new_name": "BLUEFLARE, INC.",
+      "new_ticker": "BFLR",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001602409&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -1298,7 +1338,7 @@
       "exchange": "NASDAQ",
       "old_name": "Columbus Circle Capital Corp II",
       "old_ticker": "IPXGU",
-      "new_name": "Inflection Point Acquisition Corp. VII",
+      "new_name": "Elroy Air, Inc.",
       "new_ticker": "IPXG",
       "change_type": "Name & Symbol Change",
       "date": "2026-08-26",
@@ -5933,56 +5973,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-04",
       "source": "https://thecse.com/bulletin/2025-1204-name-and-symbol-change-and-reclassification-s2-minerals-inc-stwo"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "PMC Capital Limited",
-      "old_ticker": "PMC",
-      "new_name": "L1 Global Long Short Fund Limited",
-      "new_ticker": "GLS",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Chariot Corporation Ltd",
-      "old_ticker": "CC9",
-      "new_name": "Chariot Resources Ltd",
-      "new_ticker": "CC9",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Uvre Limited",
-      "old_ticker": "UVA",
-      "new_name": "Minerals Exploration limited",
-      "new_ticker": "MEX",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Pilbara Minerals Limited",
-      "old_ticker": "PLS",
-      "new_name": "PLS Group Limited",
-      "new_ticker": "PLS",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Bryah Resources Limited",
-      "old_ticker": "BYH",
-      "new_name": "Albright Metals Ltd",
-      "new_ticker": "ABR",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     }
   ]
 }
