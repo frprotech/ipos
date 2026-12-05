@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:13:50+00:00",
+  "updated_at": "2026-12-05T08:30:16+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -145,6 +145,16 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001173420&type=8-K"
     },
     {
+      "exchange": "NASDAQ",
+      "old_name": "EShallGo Inc.",
+      "old_ticker": "",
+      "new_name": "Eshallgo International Inc",
+      "new_ticker": "EHGO",
+      "change_type": "Name Change",
+      "date": "2026-12-01",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001879754&type=8-K"
+    },
+    {
       "exchange": "ASX",
       "old_name": "International Graphite Limited",
       "old_ticker": "IG6",
@@ -277,9 +287,9 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Melar Acquisition Corp. I/Cayman",
-      "old_ticker": "EVRL",
+      "old_ticker": "MACI",
       "new_name": "Everli Global Holdings Inc.",
-      "new_ticker": "MACI",
+      "new_ticker": "EVRL",
       "change_type": "Name & Symbol Change",
       "date": "2026-11-20",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002016221&type=8-K"
@@ -597,10 +607,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "MGP INGREDIENTS INC",
-      "old_ticker": "MGPI",
+      "old_ticker": "",
       "new_name": "SEMPREON, INC",
       "new_ticker": "CASK",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-10-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000835011&type=8-K"
     },
@@ -5913,66 +5923,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-06",
       "source": "https://thecse.com/bulletin/2025-1206-name-and-symbol-change-free-battery-metal-limited-free"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Mount Gibson Iron Limited",
-      "old_ticker": "MGX",
-      "new_name": "MGX Resources Limited",
-      "new_ticker": "MGX",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Oceana Lithium Limited",
-      "old_ticker": "OCN",
-      "new_name": "Oceana Metals Limited",
-      "new_ticker": "OCN",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Liontown Resources Limited",
-      "old_ticker": "LTR",
-      "new_name": "Liontown Limited",
-      "new_ticker": "LTR",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Swift Networks Group Limited",
-      "old_ticker": "SW1",
-      "new_name": "Swift TV Ltd",
-      "new_ticker": "STV",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Linius Technologies Limited",
-      "old_ticker": "LNU",
-      "new_name": "Ion Video Ltd",
-      "new_ticker": "IOV",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "S2 Minerals Inc",
-      "new_ticker": "STWO",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-04",
-      "source": "https://thecse.com/bulletin/2025-1204-name-and-symbol-change-and-reclassification-s2-minerals-inc-stwo"
     }
   ]
 }
