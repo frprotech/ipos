@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:57:35+00:00",
+  "updated_at": "2026-12-06T08:15:47+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -287,10 +287,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Melar Acquisition Corp. I/Cayman",
-      "old_ticker": "MACI",
+      "old_ticker": "",
       "new_name": "Everli Global Holdings Inc.",
       "new_ticker": "EVRL",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-20",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002016221&type=8-K"
     },
