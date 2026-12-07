@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:58:28+00:00",
+  "updated_at": "2026-12-07T09:01:00+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -5913,16 +5913,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-08",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=307766&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Free Battery Metal Limited",
-      "new_ticker": "FREE",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-06",
-      "source": "https://thecse.com/bulletin/2025-1206-name-and-symbol-change-free-battery-metal-limited-free"
     }
   ]
 }
