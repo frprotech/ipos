@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:02:29+00:00",
+  "updated_at": "2026-12-10T03:44:06+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -415,16 +415,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002000775&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "FendX Technologies Inc",
-      "new_ticker": "FNDX",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-13",
-      "source": "https://thecse.com/bulletin/2026-1113-name-and-symbol-change-fendx-technologies-inc-fndx"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Rallybio Corp",
       "old_ticker": "",
@@ -605,16 +595,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001513525&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Clarity Metals Corp",
-      "new_ticker": "CMET",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-29",
-      "source": "https://thecse.com/bulletin/2026-1029-name-symbol-change-and-consolidation-clarity-metals-corp-cmet"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Weatherford International plc",
       "old_ticker": "",
@@ -673,16 +653,6 @@
       "change_type": "Name Change",
       "date": "2026-10-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002145470&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Flow Capital Corp",
-      "new_ticker": "FW",
-      "change_type": "Symbol Change",
-      "date": "2026-10-27",
-      "source": "https://thecse.com/bulletin/2026-1027-symbol-change-flow-capital-corp-fw"
     },
     {
       "exchange": "ASX",
@@ -855,26 +825,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001998560&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Cruz Battery Metals Corp",
-      "new_ticker": "CRUZ",
-      "change_type": "Name Change",
-      "date": "2026-10-12",
-      "source": "https://thecse.com/bulletin/2026-1012-name-change-and-consolidation-cruz-battery-metals-corp-cruz"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Cloud3 Ventures Inc",
-      "new_ticker": "CLDV",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-11",
-      "source": "https://thecse.com/bulletin/2026-1011-name-and-symbol-change-cloud3-ventures-inc-cldv"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Madison Square Garden Sports Corp.",
       "old_ticker": "MSGS",
@@ -905,16 +855,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Newfoundland Discovery Corp",
-      "new_ticker": "NEWD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-06",
-      "source": "https://thecse.com/bulletin/2026-1006-name-and-symbol-change-newfoundland-discovery-corp-newd"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Paramount Skydance Corp",
       "old_ticker": "",
@@ -923,16 +863,6 @@
       "change_type": "Name Change",
       "date": "2026-10-06",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002041610&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "General Copper Gold Corp",
-      "new_ticker": "GGLD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-04",
-      "source": "https://thecse.com/bulletin/2026-1004-name-and-symbol-change-general-copper-gold-corp-ggld"
     },
     {
       "exchange": "CSE",
@@ -1015,16 +945,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104038&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Mary Agrotechnologies Inc",
-      "new_ticker": "MARY",
-      "change_type": "Symbol Change",
-      "date": "2026-09-30",
-      "source": "https://thecse.com/bulletin/2026-0930-symbol-change-inactive-designation-mary-agrotechnologies-inc-mary"
-    },
-    {
       "exchange": "ASX",
       "old_name": "Straker Limited",
       "old_ticker": "STG",
@@ -1073,16 +993,6 @@
       "change_type": "Name Change",
       "date": "2026-09-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948443&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Pegmatite One Lithium and Gold Corp",
-      "new_ticker": "PGA",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-26",
-      "source": "https://thecse.com/bulletin/2026-0926-name-and-symbol-change-pegmatite-one-lithium-and-gold-corp-pga"
     },
     {
       "exchange": "ASX",
@@ -1213,16 +1123,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-09-09",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Lion Copper and Gold Corp",
-      "new_ticker": "LEO",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-09",
-      "source": "https://thecse.com/bulletin/2026-0909-name-symbol-change-and-consolidation-lion-copper-and-gold-corp-leo"
     },
     {
       "exchange": "NASDAQ",
@@ -1465,16 +1365,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Mountain Valley MD Holdings Inc",
-      "new_ticker": "MVMD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-25",
-      "source": "https://thecse.com/bulletin/2026-0825-name-and-symbol-change-mountain-valley-md-holdings-inc-mvmd"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Bleichroeder Acquisition France Merger Sub 2",
       "old_ticker": "PSQLW",
@@ -1533,16 +1423,6 @@
       "change_type": "Name Change",
       "date": "2026-08-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720265&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "NovaRed Mining Inc",
-      "new_ticker": "NRED",
-      "change_type": "Name Change",
-      "date": "2026-08-20",
-      "source": "https://thecse.com/bulletin/2026-0820-name-change-novared-mining-inc-nred"
     },
     {
       "exchange": "NASDAQ",
@@ -1633,16 +1513,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-08-18",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Bolt Metals Corp",
-      "new_ticker": "BOLT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-18",
-      "source": "https://thecse.com/bulletin/2026-0818-name-and-symbol-change-bolt-metals-corp-bolt"
     },
     {
       "exchange": "NASDAQ",
@@ -1755,16 +1625,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001901215&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Rhelion Life Sciences Corp",
-      "new_ticker": "RELH",
-      "change_type": "Symbol Change",
-      "date": "2026-08-06",
-      "source": "https://thecse.com/bulletin/2026-0806-symbol-change-rhelion-life-sciences-corp-relh"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Rome Wildlife, Inc.",
       "old_ticker": "",
@@ -1783,16 +1643,6 @@
       "change_type": "Name Change",
       "date": "2026-08-04",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001254699&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Slave Lake Zinc Corp",
-      "new_ticker": "SLZ",
-      "change_type": "Name Change",
-      "date": "2026-08-03",
-      "source": "https://thecse.com/bulletin/2026-0803-name-change-slave-lake-zinc-corp-slz"
     },
     {
       "exchange": "NASDAQ",
@@ -1923,16 +1773,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-07-27",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Spacefy Inc",
-      "new_ticker": "SPFY",
-      "change_type": "Symbol Change",
-      "date": "2026-07-26",
-      "source": "https://thecse.com/bulletin/2026-0726-symbol-change-inactive-designation-spacefy-inc-spfy"
     },
     {
       "exchange": "NASDAQ",
@@ -2155,16 +1995,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001630212&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "55 North Mining Inc",
-      "new_ticker": "FFF",
-      "change_type": "Name Change",
-      "date": "2026-07-12",
-      "source": "https://thecse.com/bulletin/2026-0712-name-change-55-north-mining-inc-fff"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Spring Valley Acquisition Corp. III",
       "old_ticker": "GFUZW",
@@ -2305,16 +2135,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Westmount Minerals Corp",
-      "new_ticker": "WMC",
-      "change_type": "Name Change",
-      "date": "2026-07-06",
-      "source": "https://thecse.com/bulletin/2026-0706-name-change-and-consolidation-westmount-minerals-corp-wmc"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "LIXTE BIOTECHNOLOGY HOLDINGS, INC.",
       "old_ticker": "",
@@ -2453,16 +2273,6 @@
       "change_type": "Name Change",
       "date": "2026-06-26",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=319287&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Global Health Clinics Ltd",
-      "new_ticker": "MJRX",
-      "change_type": "Symbol Change",
-      "date": "2026-06-25",
-      "source": "https://thecse.com/bulletin/2026-0625-symbol-change-inactive-designation-global-health-clinics-ltd-mjrx"
     },
     {
       "exchange": "NYSE",
@@ -2675,16 +2485,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001852551&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "EGF Theramed Health Corp",
-      "new_ticker": "TMED",
-      "change_type": "Symbol Change",
-      "date": "2026-06-15",
-      "source": "https://thecse.com/bulletin/2026-0615-symbol-change-inactive-designation-egf-theramed-health-corp-tmed"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Allbirds, Inc.",
       "old_ticker": "",
@@ -2703,16 +2503,6 @@
       "change_type": "Name Change",
       "date": "2026-06-12",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=318886&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Cullinan Metals Corp",
-      "new_ticker": "CMT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-11",
-      "source": "https://thecse.com/bulletin/2026-0611-name-and-symbol-change-cullinan-metals-corp-cmt"
     },
     {
       "exchange": "NASDAQ",
@@ -2803,16 +2593,6 @@
       "change_type": "Symbol Change",
       "date": "2026-06-08",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=318607&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Bitzero Holdings Inc",
-      "new_ticker": "BITZ.U",
-      "change_type": "Symbol Change",
-      "date": "2026-06-05",
-      "source": "https://thecse.com/bulletin/2026-0605-symbol-change-bitzero-holdings-inc-bitz-u"
     },
     {
       "exchange": "NYSE",
@@ -3108,16 +2888,6 @@
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
-      "new_name": "Eureka Lithium Corp",
-      "new_ticker": "ERKA",
-      "change_type": "Name Change",
-      "date": "2026-05-24",
-      "source": "https://thecse.com/bulletin/2026-0524-name-change-eureka-lithium-corp-erka"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
       "new_name": "Copper One Resources Corp",
       "new_ticker": "BFG",
       "change_type": "Symbol Change",
@@ -3195,16 +2965,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=317965&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "United Lithium Corp",
-      "new_ticker": "ULTH",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-20",
-      "source": "https://thecse.com/bulletin/2026-0520-name-symbol-change-and-consolidation-united-lithium-corp-ulth"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "BIF III US Aggregator (Delaware) LLC",
       "old_ticker": "",
@@ -3263,16 +3023,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-05-15",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Spod Lithium Corp",
-      "new_ticker": "SPOD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-15",
-      "source": "https://thecse.com/bulletin/2026-0515-name-symbol-change-and-consolidation-spod-lithium-corp-spod"
     },
     {
       "exchange": "NASDAQ",
@@ -3375,16 +3125,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=317806&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Scryb Inc",
-      "new_ticker": "SCYB",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-09",
-      "source": "https://thecse.com/bulletin/2026-0509-name-and-symbol-change-scryb-inc-scyb"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Skycorp Solar Group Ltd",
       "old_ticker": "",
@@ -3433,16 +3173,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-05-06",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Nuclear Vision Limited",
-      "new_ticker": "NUKV",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-06",
-      "source": "https://thecse.com/bulletin/2026-0506-name-and-symbol-change-nuclear-vision-limited-nukv"
     },
     {
       "exchange": "NASDAQ",
@@ -3745,16 +3475,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=316469&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Quebec Nickel Corp",
-      "new_ticker": "QNI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-20",
-      "source": "https://thecse.com/bulletin/2026-0420-name-and-symbol-change-quebec-nickel-corp-qni"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Beauty Health Co",
       "old_ticker": "",
@@ -3773,16 +3493,6 @@
       "change_type": "Name Change",
       "date": "2026-04-20",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001095435&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Vanguard Mining Corp",
-      "new_ticker": "UUU",
-      "change_type": "Name Change",
-      "date": "2026-04-19",
-      "source": "https://thecse.com/bulletin/2026-0419-name-change-and-consolidation-vanguard-mining-corp-uuu"
     },
     {
       "exchange": "NYSE",
@@ -3818,41 +3528,11 @@
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
-      "new_name": "Allied Strategic Resource Corp",
-      "new_ticker": "ASR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-13",
-      "source": "https://thecse.com/bulletin/2026-0413-name-and-symbol-change-allied-strategic-resource-corp-asr"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
       "new_name": "Algernon Health Inc",
       "new_ticker": "AGN",
       "change_type": "Name & Symbol Change",
       "date": "2026-04-12",
       "source": "https://thecse.com/bulletin/2026-0412-name-symbol-change-and-consolidation-algernon-health-inc-agn"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Supreme Critical Metals Inc",
-      "new_ticker": "CRIT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-10",
-      "source": "https://thecse.com/bulletin/2026-0410-name-and-symbol-change-supreme-critical-metals-inc-crit"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Carmanah Minerals Corp",
-      "new_ticker": "CARM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-07",
-      "source": "https://thecse.com/bulletin/2026-0407-name-and-symbol-change-carmanah-minerals-corp-carm"
     },
     {
       "exchange": "NASDAQ",
@@ -4023,16 +3703,6 @@
       "change_type": "Name Change",
       "date": "2026-03-23",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389545&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "SBD Capital Corp",
-      "new_ticker": "SBD",
-      "change_type": "Symbol Change",
-      "date": "2026-03-21",
-      "source": "https://thecse.com/bulletin/2026-0321-symbol-change-inactive-designation-sbd-capital-corp-sbd"
     },
     {
       "exchange": "ASX",
@@ -4285,16 +3955,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Xcite Resources Inc",
-      "new_ticker": "XRI",
-      "change_type": "Name Change",
-      "date": "2026-03-04",
-      "source": "https://thecse.com/bulletin/2026-0304-name-change-xcite-resources-inc-xri"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "PRESIDIO PUBCO INC.",
       "old_ticker": "",
@@ -4365,16 +4025,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=313153&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Nirvana Life Sciences Inc",
-      "new_ticker": "NIRV",
-      "change_type": "Symbol Change",
-      "date": "2026-02-28",
-      "source": "https://thecse.com/bulletin/2026-0228-symbol-change-inactive-designation-nirvana-life-sciences-inc-nirv"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Armada Hoffler Properties, Inc.",
       "old_ticker": "",
@@ -4405,16 +4055,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002111838&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Global UAV Technologies Ltd",
-      "new_ticker": "UAV",
-      "change_type": "Symbol Change",
-      "date": "2026-02-25",
-      "source": "https://thecse.com/bulletin/2026-0225-symbol-change-inactive-designation-global-uav-technologies-ltd-uav"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "BLACKBOXSTOCKS INC.",
       "old_ticker": "",
@@ -4435,16 +4075,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001789192&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Inspiration Energy Corp",
-      "new_ticker": "ISP",
-      "change_type": "Name Change",
-      "date": "2026-02-23",
-      "source": "https://thecse.com/bulletin/2026-0223-name-change-inspiration-energy-corp-isp"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Cipher Mining Inc.",
       "old_ticker": "",
@@ -4463,16 +4093,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-02-23",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=312845&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Exploits Discovery Corp",
-      "new_ticker": "NFLD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-20",
-      "source": "https://thecse.com/bulletin/2026-0220-name-and-symbol-change-exploits-discovery-corp-nfld"
     },
     {
       "exchange": "NASDAQ",
@@ -4665,26 +4285,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Canadian Metals Inc",
-      "new_ticker": "CME",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-13",
-      "source": "https://thecse.com/bulletin/2026-0213-name-and-symbol-change-canadian-metals-inc-cme"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Rumble Resources Inc",
-      "new_ticker": "RB",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-12",
-      "source": "https://thecse.com/bulletin/2026-0212-name-and-symbol-change-rumble-resources-inc-rb"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "VersaB Corp",
       "old_ticker": "",
@@ -4743,16 +4343,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-02-11",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=311906&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Beyond Lithium Inc",
-      "new_ticker": "BY",
-      "change_type": "Name Change",
-      "date": "2026-02-10",
-      "source": "https://thecse.com/bulletin/2026-0210-name-change-beyond-lithium-inc-by"
     },
     {
       "exchange": "NASDAQ",
@@ -4915,16 +4505,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002068385&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Mydecine Innovations Group Inc",
-      "new_ticker": "MYCO",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-01",
-      "source": "https://thecse.com/bulletin/2026-0201-name-and-symbol-change-mydecine-innovations-group-inc-myco"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "LENDWAY, INC.",
       "old_ticker": "",
@@ -5043,16 +4623,6 @@
       "change_type": "Name Change",
       "date": "2026-01-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Troy Minerals Inc",
-      "new_ticker": "TROY",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-01-25",
-      "source": "https://thecse.com/bulletin/2026-0125-name-and-symbol-change-troy-minerals-inc-troy"
     },
     {
       "exchange": "CSE",
@@ -5275,16 +4845,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Mijem Newcomm Tech Inc",
-      "new_ticker": "MJEM",
-      "change_type": "Symbol Change",
-      "date": "2026-01-09",
-      "source": "https://thecse.com/bulletin/2026-0109-resumption-and-symbol-change-inactive-designation-mijem-newcomm-tech-inc-mjem"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Pure Storage, Inc.",
       "old_ticker": "",
@@ -5385,16 +4945,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
     },
     {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Forte Group Holdings Inc",
-      "new_ticker": "FGH",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-01-06",
-      "source": "https://thecse.com/bulletin/2026-0106-name-symbol-change-and-consolidation-forte-group-holdings-inc-fgh"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Buda Juice LLC",
       "old_ticker": "",
@@ -5463,16 +5013,6 @@
       "change_type": "Name Change",
       "date": "2025-12-29",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001959023&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Prudent Minerals Corp",
-      "new_ticker": "PRUD",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-27",
-      "source": "https://thecse.com/bulletin/2025-1227-name-and-symbol-change-prudent-minerals-corp-prud"
     },
     {
       "exchange": "TSXV",
@@ -5583,16 +5123,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-19",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Alerio Gold Corp",
-      "new_ticker": "ALE",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-19",
-      "source": "https://thecse.com/bulletin/2025-1219-name-and-symbol-change-alerio-gold-corp-ale"
     },
     {
       "exchange": "NYSE",
@@ -5883,56 +5413,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-10",
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Scope Technologies Corp",
-      "new_ticker": "SCPE",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-10",
-      "source": "https://thecse.com/bulletin/2025-1210-name-and-symbol-change-scope-technologies-corp-scpe"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Thunderbird Resources Limited",
-      "old_ticker": "THB",
-      "new_name": "Xpedra Resources Limited",
-      "new_ticker": "XPD",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Pure Hydrogen Corporation Limited",
-      "old_ticker": "PH2",
-      "new_name": "Pure One Corporation Limited",
-      "new_ticker": "P1E",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Green Critical Minerals Limited",
-      "old_ticker": "GCM",
-      "new_name": "GCM Corporation Limited",
-      "new_ticker": "GCM",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "Rose Holdco Pte. Ltd.",
-      "old_ticker": "HQWWW",
-      "new_name": "Horizon Quantum Holdings Ltd.",
-      "new_ticker": "HQ",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-09",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088256&type=8-K"
     }
   ]
 }
