@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:35:40+00:00",
+  "updated_at": "2026-12-11T15:52:32+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -5863,36 +5863,6 @@
       "change_type": "Name Change",
       "date": "2025-12-11",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=307866&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Race Oncology Ltd",
-      "old_ticker": "RAC",
-      "new_name": "Racura Oncology Ltd",
-      "new_ticker": "RAC",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-10",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "GBM Resources Limited",
-      "old_ticker": "GBZ",
-      "new_name": "GBM Resources Limited.",
-      "new_ticker": "GBM",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-10",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Scope Technologies Corp",
-      "new_ticker": "SCPE",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-10",
-      "source": "https://thecse.com/bulletin/2025-1210-name-and-symbol-change-scope-technologies-corp-scpe"
     }
   ]
 }
