@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-14T14:57:15+00:00",
+  "updated_at": "2026-12-15T14:28:31+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "CSE",
+      "old_name": "",
+      "old_ticker": "",
+      "new_name": "Bighorn Metals Corp",
+      "new_ticker": "HRNY",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-19",
+      "source": "https://thecse.com/bulletin/2026-1219-name-and-symbol-change-bighorn-metals-corp-hrny"
+    },
+    {
+      "exchange": "CSE",
+      "old_name": "",
+      "old_ticker": "",
+      "new_name": "Dark Star Minerals Inc",
+      "new_ticker": "BATT",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-18",
+      "source": "https://thecse.com/bulletin/2026-1218-name-and-symbol-change-dark-star-minerals-inc-batt"
+    },
     {
       "exchange": "ASX",
       "old_name": "Discovery Alaska Limited",
@@ -133,16 +153,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "FingerMotion, Inc.",
-      "old_ticker": "",
-      "new_name": "BLUEFLARE, INC.",
-      "new_ticker": "BFLR",
-      "change_type": "Name Change",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001602409&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -343,6 +353,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-11-20",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002016221&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "ODNB Financial Corp",
+      "old_ticker": "",
+      "new_name": "National Capital Bancorp, Inc.",
+      "new_ticker": "NACB",
+      "change_type": "Name Change",
+      "date": "2026-11-19",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001947463&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -655,16 +675,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "MGP INGREDIENTS INC",
-      "old_ticker": "",
-      "new_name": "SEMPREON, INC",
-      "new_ticker": "CASK",
-      "change_type": "Name Change",
-      "date": "2026-10-28",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000835011&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "DS SMITH LTD",
       "old_ticker": "",
@@ -673,6 +683,16 @@
       "change_type": "Name Change",
       "date": "2026-10-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002145470&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "MGP INGREDIENTS INC",
+      "old_ticker": "",
+      "new_name": "SEMPREON, INC",
+      "new_ticker": "CASK",
+      "change_type": "Name Change",
+      "date": "2026-10-28",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000835011&type=8-K"
     },
     {
       "exchange": "CSE",
@@ -2936,7 +2956,7 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "eXp World Holdings, Inc.",
+      "old_name": "EXP World Holdings, Inc.",
       "old_ticker": "",
       "new_name": "AGNT, Inc.",
       "new_ticker": "AGNT",
@@ -3526,16 +3546,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Viewbix Inc.",
-      "old_ticker": "",
-      "new_name": "QUANTUM X LABS INC.",
-      "new_ticker": "QXL",
-      "change_type": "Name Change",
-      "date": "2026-04-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797542&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Capstone Green Energy Holdings, Inc.",
       "old_ticker": "",
       "new_name": "Capstone Energy Plus, Inc.",
@@ -3543,6 +3553,16 @@
       "change_type": "Name Change",
       "date": "2026-04-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009759&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Viewbix Inc.",
+      "old_ticker": "",
+      "new_name": "QUANTUM X LABS INC.",
+      "new_ticker": "QXL",
+      "change_type": "Name Change",
+      "date": "2026-04-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797542&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -3586,16 +3606,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "ALT5 Sigma Corp",
-      "old_ticker": "",
-      "new_name": "AI Financial Corp",
-      "new_ticker": "AIFC",
-      "change_type": "Name Change",
-      "date": "2026-04-28",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862861&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "StableX Technologies, Inc.",
       "old_ticker": "",
       "new_name": "Fabric.AI, Inc.",
@@ -3603,6 +3613,16 @@
       "change_type": "Name Change",
       "date": "2026-04-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086745&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "ALT5 Sigma Corp",
+      "old_ticker": "",
+      "new_name": "AI Financial Corp",
+      "new_ticker": "AIFC",
+      "change_type": "Name Change",
+      "date": "2026-04-28",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862861&type=8-K"
     },
     {
       "exchange": "TSXV",
