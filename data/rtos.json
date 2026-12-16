@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:51:38+00:00",
+  "updated_at": "2026-12-16T21:25:49+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -1885,16 +1885,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631574&type=8-K"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "Tevogen Bio Holdings Inc.",
-      "old_ticker": "TVGNW",
-      "new_name": "Tevogen Inc.",
-      "new_ticker": "TVGN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860871&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Ultra AI Opportunities Inc.",
       "old_ticker": "",
@@ -1903,6 +1893,16 @@
       "change_type": "Name Change",
       "date": "2026-07-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002077345&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Tevogen Bio Holdings Inc.",
+      "old_ticker": "TVGNW",
+      "new_name": "Tevogen Inc.",
+      "new_ticker": "TVGN",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-07-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860871&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -2876,16 +2876,6 @@
     },
     {
       "exchange": "NYSE",
-      "old_name": "Voyager Technologies, Inc./DE",
-      "old_ticker": "",
-      "new_name": "Voyager Technologies, Inc./TX",
-      "new_ticker": "VOYG",
-      "change_type": "Name Change",
-      "date": "2026-06-04",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001788060&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
       "old_name": "FRESH DEL MONTE PRODUCE INC",
       "old_ticker": "",
       "new_name": "DEL MONTE CORP",
@@ -2893,6 +2883,16 @@
       "change_type": "Name Change",
       "date": "2026-06-04",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047340&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Voyager Technologies, Inc./DE",
+      "old_ticker": "",
+      "new_name": "Voyager Technologies, Inc./TX",
+      "new_ticker": "VOYG",
+      "change_type": "Name Change",
+      "date": "2026-06-04",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001788060&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -3196,16 +3196,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "GCI Liberty, Inc.",
-      "old_ticker": "",
-      "new_name": "Liberty Capital Corp/NV",
-      "new_ticker": "GLIBA",
-      "change_type": "Name Change",
-      "date": "2026-05-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002057463&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Bleichroeder Acquisition 2 France",
       "old_ticker": "PSQLW",
       "new_name": "Pasqal Holding SA",
@@ -3213,6 +3203,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-05-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002119292&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "GCI Liberty, Inc.",
+      "old_ticker": "",
+      "new_name": "Liberty Capital Corp/NV",
+      "new_ticker": "GLIBA",
+      "change_type": "Name Change",
+      "date": "2026-05-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002057463&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -5406,16 +5406,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Sunrise New Energy Co., Ltd.",
-      "old_ticker": "",
-      "new_name": "E-Power Inc.",
-      "new_ticker": "EPOW",
-      "change_type": "Name Change",
-      "date": "2026-01-07",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "FIBROGEN INC",
       "old_ticker": "",
       "new_name": "KYNTRA BIO, INC.",
@@ -5423,6 +5413,16 @@
       "change_type": "Name Change",
       "date": "2026-01-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Sunrise New Energy Co., Ltd.",
+      "old_ticker": "",
+      "new_name": "E-Power Inc.",
+      "new_ticker": "EPOW",
+      "change_type": "Name Change",
+      "date": "2026-01-07",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
     },
     {
       "exchange": "CSE",
