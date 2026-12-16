@@ -787,5 +787,12 @@
       "symbol_was": "MAGA",
       "effective_on": "2026-12-03"
     }
+  ],
+  "DARK": [
+    {
+      "name_was": "Dark Star Minerals Inc.",
+      "symbol_was": "BATT",
+      "effective_on": "2026-12-16"
+    }
   ]
 }

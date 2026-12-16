@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:28:31+00:00",
+  "updated_at": "2026-12-16T08:51:38+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -15,6 +15,16 @@
       "source": "https://thecse.com/bulletin/2026-1219-name-and-symbol-change-bighorn-metals-corp-hrny"
     },
     {
+      "exchange": "ASX",
+      "old_name": "Australian Mines Limited",
+      "old_ticker": "AUZ",
+      "new_name": "First Scandium Limited",
+      "new_ticker": "FSD",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-18",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
+    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -23,6 +33,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-18",
       "source": "https://thecse.com/bulletin/2026-1218-name-and-symbol-change-dark-star-minerals-inc-batt"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "NextCure, Inc.",
+      "old_ticker": "NXTC",
+      "new_name": "Avere Therapeutics, Inc.",
+      "new_ticker": "AVRX",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-11",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -47,10 +67,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "STANDARD BIOTOOLS INC.",
-      "old_ticker": "",
+      "old_ticker": "LAB",
       "new_name": "TREELINE BIOSCIENCES, INC.",
-      "new_ticker": "LAB",
-      "change_type": "Name Change",
+      "new_ticker": "TRLN",
+      "change_type": "Name & Symbol Change",
       "date": "2026-12-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001162194&type=8-K"
     },
@@ -227,10 +247,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Super League Enterprise, Inc.",
-      "old_ticker": "SLE",
+      "old_ticker": "",
       "new_name": "Superplanet, Inc.",
       "new_ticker": "SUPA",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001621672&type=8-K"
     },
@@ -5753,76 +5773,6 @@
       "change_type": "Name Change",
       "date": "2025-12-16",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948294&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Trigg Minerals Limited",
-      "old_ticker": "TMG",
-      "new_name": "American Tungsten & Antimony Ltd",
-      "new_ticker": "AT4",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-15",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Netlinkz Limited",
-      "old_ticker": "NET",
-      "new_name": "Securelink Networks Limited",
-      "new_ticker": "SN8",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-15",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Axiom Properties Limited",
-      "old_ticker": "AXI",
-      "new_name": "Axtec Limited",
-      "new_ticker": "AXI",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-15",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "Bluerock Total Income (plus) Real Estate Fund",
-      "old_ticker": "",
-      "new_name": "Bluerock Private Real Estate Fund",
-      "new_ticker": "BPRE",
-      "change_type": "Name Change",
-      "date": "2025-12-15",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551047&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "B. Riley Financial, Inc.",
-      "old_ticker": "RILYG",
-      "new_name": "BRC Group Holdings, Inc.",
-      "new_ticker": "RILY",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-15",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001464790&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "THUMZUP MEDIA Corp",
-      "old_ticker": "",
-      "new_name": "Datacentrex, Inc.",
-      "new_ticker": "DTCX",
-      "change_type": "Name Change",
-      "date": "2025-12-15",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853825&type=8-K"
-    },
-    {
-      "exchange": "TSXV",
-      "old_name": "MARGARET LAKE DIAMONDS INC.",
-      "old_ticker": "DIA",
-      "new_name": "VAULT STRATEGIC MINING CORP.",
-      "new_ticker": "KNOX",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-15",
-      "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=307906&CORRECTION_FLG=N&HC_FLAG1=checked"
     }
   ]
 }
