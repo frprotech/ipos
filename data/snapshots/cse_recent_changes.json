@@ -794,5 +794,12 @@
       "symbol_was": "BATT",
       "effective_on": "2026-12-16"
     }
+  ],
+  "LELV": [
+    {
+      "name_was": "Bighorn Metals Corp.",
+      "symbol_was": "HRNY",
+      "effective_on": "2026-12-17"
+    }
   ]
 }

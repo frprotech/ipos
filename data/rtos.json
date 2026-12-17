@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:25:49+00:00",
+  "updated_at": "2026-12-17T06:40:59+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -35,6 +35,16 @@
       "source": "https://thecse.com/bulletin/2026-1218-name-and-symbol-change-dark-star-minerals-inc-batt"
     },
     {
+      "exchange": "NYSE",
+      "old_name": "ALBANY INTERNATIONAL CORP /DE/",
+      "old_ticker": "",
+      "new_name": "ALBANY INNOVATIVE MATERIALS, INC. /DE/",
+      "new_ticker": "AIN",
+      "change_type": "Name Change",
+      "date": "2026-12-15",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000819793&type=8-K"
+    },
+    {
       "exchange": "NASDAQ",
       "old_name": "NextCure, Inc.",
       "old_ticker": "NXTC",
@@ -43,6 +53,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Calisa Acquisition Corp",
+      "old_ticker": "ALIS",
+      "new_name": "Goodvision AI Holding Ltd",
+      "new_ticker": "GVAI",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-11",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026767&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -607,10 +627,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "CCH Holdings Ltd",
-      "old_ticker": "",
+      "old_ticker": "CCHH",
       "new_name": "Foodverse Holding Ltd",
-      "new_ticker": "CCHH",
-      "change_type": "Name Change",
+      "new_ticker": "FDVS",
+      "change_type": "Name & Symbol Change",
       "date": "2026-11-03",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074123&type=8-K"
     },
@@ -5763,16 +5783,6 @@
       "change_type": "Name Change",
       "date": "2025-12-17",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=308152&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "Nature Wood Group Ltd",
-      "old_ticker": "",
-      "new_name": "CL Workshop Group Ltd",
-      "new_ticker": "NWGL",
-      "change_type": "Name Change",
-      "date": "2025-12-16",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948294&type=8-K"
     }
   ]
 }
