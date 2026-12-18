@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:26:19+00:00",
+  "updated_at": "2026-12-18T22:29:31+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -176,16 +176,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Athena Technology Acquisition Corp. II",
-      "old_ticker": "",
-      "new_name": "ACE GREEN HOLDINGS, INC.",
-      "new_ticker": "AGXI",
-      "change_type": "Name Change",
-      "date": "2026-12-02",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001882198&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Inflection Point Acquisition Corp. VII",
       "old_ticker": "ELRYW",
       "new_name": "Elroy Air, Inc.",
@@ -193,6 +183,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088805&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Athena Technology Acquisition Corp. II",
+      "old_ticker": "",
+      "new_name": "ACE GREEN HOLDINGS, INC.",
+      "new_ticker": "AGXI",
+      "change_type": "Name Change",
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001882198&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -756,16 +756,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Laser Photonics Corp",
-      "old_ticker": "",
-      "new_name": "LASE Corp.",
-      "new_ticker": "LASE",
-      "change_type": "Name Change",
-      "date": "2026-10-26",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807887&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Brera Holdings PLC",
       "old_ticker": "",
       "new_name": "Solmate Infrastructure PLC",
@@ -773,6 +763,16 @@
       "change_type": "Name Change",
       "date": "2026-10-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001939965&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Laser Photonics Corp",
+      "old_ticker": "",
+      "new_name": "LASE Corp.",
+      "new_ticker": "LASE",
+      "change_type": "Name Change",
+      "date": "2026-10-26",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807887&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -1005,16 +1005,6 @@
       "source": "https://thecse.com/bulletin/2026-1003-name-change-king-global-ventures-inc-king"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "Wisekey International Holding S.A.",
-      "old_ticker": "",
-      "new_name": "WISeQey Corp.",
-      "new_ticker": "WQEY",
-      "change_type": "Name Change",
-      "date": "2026-10-02",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738699&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Viking Acquisition Corp I",
       "old_ticker": "",
@@ -1023,6 +1013,16 @@
       "change_type": "Name Change",
       "date": "2026-10-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080023&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Wisekey International Holding S.A.",
+      "old_ticker": "",
+      "new_name": "WISeQey Corp.",
+      "new_ticker": "WQEY",
+      "change_type": "Name Change",
+      "date": "2026-10-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738699&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -1645,16 +1645,6 @@
       "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
-      "exchange": "NYSE",
-      "old_name": "NYLI CBRE Global Infrastructure Megatrends Term Fund",
-      "old_ticker": "",
-      "new_name": "NYLIM CBRE Global Infrastructure Megatrends Term Fund",
-      "new_ticker": "MEGI",
-      "change_type": "Name Change",
-      "date": "2026-08-19",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855066&type=8-K"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Adlai Nortye Ltd.",
       "old_ticker": "",
@@ -1663,6 +1653,16 @@
       "change_type": "Name Change",
       "date": "2026-08-19",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944552&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "NYLI CBRE Global Infrastructure Megatrends Term Fund",
+      "old_ticker": "",
+      "new_name": "NYLIM CBRE Global Infrastructure Megatrends Term Fund",
+      "new_ticker": "MEGI",
+      "change_type": "Name Change",
+      "date": "2026-08-19",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855066&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -5155,16 +5155,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823144&type=8-K"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "MicroTransponder, Inc.",
-      "old_ticker": "",
-      "new_name": "Mobia Medical, Inc.",
-      "new_ticker": "MOBI",
-      "change_type": "Name Change",
-      "date": "2026-01-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489993&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Fundrise Growth Tech Fund, LLC",
       "old_ticker": "",
@@ -5173,6 +5163,16 @@
       "change_type": "Name Change",
       "date": "2026-01-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001867090&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "MicroTransponder, Inc.",
+      "old_ticker": "",
+      "new_name": "Mobia Medical, Inc.",
+      "new_ticker": "MOBI",
+      "change_type": "Name Change",
+      "date": "2026-01-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489993&type=8-K"
     },
     {
       "exchange": "CSE",
