@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:18:04+00:00",
+  "updated_at": "2026-12-18T12:41:15+00:00",
   "sources_failed": [
     "US"
   ],
@@ -10,6 +10,16 @@
       "exchange": "ASX",
       "listing_date": null,
       "sector": "Mining & Materials",
+      "status": "Upcoming",
+      "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
+      "fetched_at": "2026-12-18"
+    },
+    {
+      "company": "APC Spatium Royalties Ltd - TBA",
+      "ticker": "ARY",
+      "exchange": "ASX",
+      "listing_date": null,
+      "sector": "Financial Services",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
       "fetched_at": "2026-12-18"
@@ -40,16 +50,6 @@
       "exchange": "ASX",
       "listing_date": "2027-02-24",
       "sector": "Mining & Materials",
-      "status": "Upcoming",
-      "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
-    },
-    {
-      "company": "APC Spatium Royalties Ltd",
-      "ticker": "ARY",
-      "exchange": "ASX",
-      "listing_date": "2027-02-12",
-      "sector": "Financial Services",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
       "fetched_at": "2026-12-18"
