@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:58:09+00:00",
+  "updated_at": "2026-12-18T13:26:19+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -187,7 +187,7 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Inflection Point Acquisition Corp. VII",
-      "old_ticker": "IPXG",
+      "old_ticker": "ELRYW",
       "new_name": "Elroy Air, Inc.",
       "new_ticker": "ELRY",
       "change_type": "Name & Symbol Change",
@@ -1477,7 +1477,7 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Columbus Circle Capital Corp II",
-      "old_ticker": "IPXG",
+      "old_ticker": "ELRYW",
       "new_name": "Elroy Air, Inc.",
       "new_ticker": "ELRY",
       "change_type": "Name & Symbol Change",
