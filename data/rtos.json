@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:46:16+00:00",
+  "updated_at": "2026-12-19T12:48:56+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -33,6 +33,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-18",
       "source": "https://thecse.com/bulletin/2026-1218-name-and-symbol-change-dark-star-minerals-inc-batt"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "ODYSSEY MARINE EXPLORATION INC",
+      "old_ticker": "OMEX",
+      "new_name": "American Ocean Minerals Corp",
+      "new_ticker": "AOMC",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-16",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798528&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -357,10 +367,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Eagle Bancorp Montana, Inc.",
-      "old_ticker": "EBMT",
+      "old_ticker": "",
       "new_name": "Opportunity Bancorp, Inc.",
       "new_ticker": "OBMT",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-23",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001478454&type=8-K"
     },
@@ -407,10 +417,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Passage BIO, Inc.",
-      "old_ticker": "PASG",
+      "old_ticker": "",
       "new_name": "Remix Therapeutics, Inc.",
       "new_ticker": "RMTX",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-19",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001787297&type=8-K"
     },
@@ -653,6 +663,16 @@
       "change_type": "Name Change",
       "date": "2026-11-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001625297&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "NXG Cushing Midstream Energy Fund",
+      "old_ticker": "",
+      "new_name": "NXG Cushing Energy Infrastructure Fund",
+      "new_ticker": "SRV",
+      "change_type": "Name Change",
+      "date": "2026-10-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001400897&type=8-K"
     },
     {
       "exchange": "NASDAQ",
