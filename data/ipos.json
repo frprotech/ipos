@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:57:43+00:00",
+  "updated_at": "2026-12-19T05:07:30+00:00",
   "sources_failed": [
     "US"
   ],
@@ -12,7 +12,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "APC Spatium Royalties Ltd - TBA",
@@ -22,7 +22,7 @@
       "sector": "Financial Services",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "M Battery Materials Limited - TBA",
@@ -32,7 +32,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Maverick Uranium Limited - TBA",
@@ -42,7 +42,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Indigo Metals Limited",
@@ -52,7 +52,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vital Healthcare Property Trust",
@@ -62,7 +62,7 @@
       "sector": "Healthcare",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "XLR8 Metals Limited",
@@ -72,7 +72,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "ABC Commodities Limited",
@@ -82,7 +82,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manda Resources Ltd",
@@ -92,7 +92,7 @@
       "sector": "Mining & Materials",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://glenrosagoldmining.com/",
@@ -102,7 +102,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Westlinear Minerals Corp.",
@@ -112,7 +112,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Charter Hall Deep Value Yield REIT",
@@ -122,7 +122,7 @@
       "sector": "Financial Services",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Kartoon Studios Acquisition Corp",
@@ -142,7 +142,7 @@
       "sector": "Financial Services",
       "status": "Upcoming",
       "source": "https://www.asx.com.au/listings/upcoming-floats-and-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Football Manager SPAC Inc.",
@@ -172,7 +172,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NevGold Corp.",
@@ -182,7 +182,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced Canadian Utilities HighShares ETF",
@@ -192,7 +192,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced Global Commodity Producers HighShares ETF",
@@ -202,7 +202,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced Global Technology HighShares ETF",
@@ -212,7 +212,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced U.S. Banks HighShares ETF",
@@ -222,7 +222,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Balanced ETF",
@@ -232,7 +232,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Conservative ETF",
@@ -242,7 +242,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Equity ETF",
@@ -252,7 +252,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Growth ETF",
@@ -262,7 +262,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins US High Yield Bond Index ETF",
@@ -272,7 +272,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vanguard FTSE Emerging Markets All Cap Index Direct ETF",
@@ -282,7 +282,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Viro Resources Ltd.",
@@ -292,7 +292,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://qvtc.ai/",
@@ -302,7 +302,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Tributary Exploration Inc.",
@@ -312,7 +312,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://panthermetals.com/",
@@ -322,7 +322,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Peptide Development Labs Inc.",
@@ -332,7 +332,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Anthropic, PBC",
@@ -352,7 +352,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Anthropic HighShares ETF",
@@ -362,7 +362,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) Anthropic ETF",
@@ -372,7 +372,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) SanDisk ETF",
@@ -382,7 +382,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.timeplay.com",
@@ -392,7 +392,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Anthropic CDR (CAD Hedged)",
@@ -402,7 +402,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NorthStar Earth & Space Enterprises, Inc.",
@@ -412,7 +412,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Nebius Group CDR (CAD Hedged)",
@@ -422,7 +422,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Global All-in-One HighShares ETF",
@@ -432,7 +432,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve All-Equity Dividend ETF Portfolio",
@@ -442,7 +442,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve Balanced Dividend ETF Portfolio",
@@ -452,7 +452,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "WINDWARD BIO GROUP AG",
@@ -492,7 +492,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Hamilton U.S. T-Bill ETF",
@@ -502,7 +502,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SLGI MFS Blended Research Global Equity Fund",
@@ -512,7 +512,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SLGI MFS Blended Research International Equity Fund",
@@ -522,7 +522,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sun Life Balanced ETF+ Portfolio",
@@ -532,7 +532,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sun Life Conservative ETF+ Portfolio",
@@ -542,7 +542,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sun Life Equity ETF+ Portfolio",
@@ -552,7 +552,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sun Life Fixed Income ETF+ Portfolio",
@@ -562,7 +562,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sun Life Growth ETF+ Portfolio",
@@ -572,7 +572,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO European Securitized Credit ETF",
@@ -582,7 +582,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Fixed Income ETF",
@@ -592,7 +592,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Global Securitized Credit Hedged to CAD ETF",
@@ -602,7 +602,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Global Short-Term Discount Bond Hedged to CAD ETF",
@@ -612,7 +612,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Income ETF",
@@ -622,7 +622,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO MSCI All Country World Index ETF",
@@ -632,7 +632,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.vesaliuslabs.com/",
@@ -642,7 +642,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://revexploration.com/",
@@ -652,7 +652,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fireweed Metals Corp.",
@@ -662,7 +662,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Maritime Launch Services Inc.",
@@ -672,7 +672,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Purpose Active Equity Fund",
@@ -682,7 +682,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Narragansett Bancorp, Inc.",
@@ -702,7 +702,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "ForAll Core & More U.S. Equity Index ETF",
@@ -712,7 +712,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mulvihill Corporate Bond Fund",
@@ -722,7 +722,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Modus Emerging Markets Equity ETF",
@@ -732,7 +732,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Central Asia Metals plc",
@@ -742,7 +742,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://lunrcorp.com/",
@@ -752,7 +752,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "http://www.g3goldfields.com",
@@ -762,7 +762,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Dynamic Systematic Canadian Equity ETF",
@@ -772,7 +772,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Dynamic Systematic International Equity ETF",
@@ -782,7 +782,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Dynamic Systematic U.S. Equity ETF",
@@ -792,7 +792,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Lysander-Triasima Canadian Equity Fund",
@@ -802,7 +802,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NEI Balanced ETF Portfolio",
@@ -812,7 +812,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NEI Conservative Income ETF Portfolio",
@@ -822,7 +822,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NEI Global Short-Term Bond Fund",
@@ -832,7 +832,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NEI Growth ETF Portfolio",
@@ -842,7 +842,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.dgentech.io",
@@ -852,7 +852,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Bloom Energy CDR (CAD Hedged)",
@@ -862,7 +862,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Bristol-Myers Squibb CDR (CAD Hedged)",
@@ -872,7 +872,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Cerebras Systems CDR (CAD Hedged)",
@@ -882,7 +882,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Coherent CDR (CAD Hedged)",
@@ -892,7 +892,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Datadog CDR (CAD Hedged)",
@@ -902,7 +902,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Dell Technologies CDR (CAD Hedged)",
@@ -912,7 +912,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fortinet CDR",
@@ -922,7 +922,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Lumentum CDR",
@@ -932,7 +932,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Rocket Lab CDR",
@@ -942,7 +942,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Snowflake CDR",
@@ -952,7 +952,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Valero Energy CDR",
@@ -962,7 +962,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://pmx-corp.com/",
@@ -972,7 +972,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton Financials HighPay ETF",
@@ -982,7 +982,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton Technology HighPay ETF",
@@ -992,7 +992,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Blackrock Silver Corp.",
@@ -1002,7 +1002,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CI Forge First Conservative Alternative Fund",
@@ -1012,7 +1012,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CI Forge First Long Short Alternative Fund",
@@ -1022,7 +1022,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Alphabet PowerStock ETF",
@@ -1032,7 +1032,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Amazon PowerStock ETF",
@@ -1042,7 +1042,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Apple PowerStock ETF",
@@ -1052,7 +1052,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X NVIDIA PowerStock ETF",
@@ -1062,7 +1062,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X SpaceX PowerStock ETF",
@@ -1072,7 +1072,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Tesla PowerStock ETF",
@@ -1082,7 +1082,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Next Edge CIA Disciplined Growth Portfolio",
@@ -1092,7 +1092,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint American Growth Fund",
@@ -1102,7 +1102,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.stjamesgold.com",
@@ -1112,7 +1112,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.corusent.com/",
@@ -1122,7 +1122,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://algo8.ai/",
@@ -1132,7 +1132,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "iShares A.I. Innovation and Tech ETF",
@@ -1142,7 +1142,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Core Bond",
@@ -1152,7 +1152,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Emerging Markets Bond Fund",
@@ -1162,7 +1162,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO MSCI Latin America GDP Weighted Index ETF",
@@ -1172,7 +1172,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Heliostar Metals Ltd.",
@@ -1182,7 +1182,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Global Quant Equity ETF",
@@ -1192,7 +1192,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest All-In-One High Income Shares ETF",
@@ -1202,7 +1202,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest ASML Enhanced High Income Shares ETF",
@@ -1212,7 +1212,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Berkshire Hathaway Enhanced High Income Shares ETF",
@@ -1222,7 +1222,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Intel Enhanced High Income Shares ETF",
@@ -1232,7 +1232,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Micron Enhanced High Income Shares ETF",
@@ -1242,7 +1242,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Global Equity & Gold Overlay ETF",
@@ -1252,7 +1252,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Modus Global Equity ETF",
@@ -1262,7 +1262,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Modus Global Small-Mid Cap Equity ETF",
@@ -1272,7 +1272,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Modus International Equity ETF",
@@ -1282,7 +1282,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.tunsteneagle.com",
@@ -1292,7 +1292,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife All-Equity ETF Portfolio",
@@ -1302,7 +1302,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife All-Fixed Income ETF Portfolio",
@@ -1312,7 +1312,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife Corporate Bond Fund",
@@ -1322,7 +1322,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife Smart International Dividend ETF - USD",
@@ -1332,7 +1332,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Middlefield Alternative Global Fixed Income Fund",
@@ -1342,7 +1342,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Middlefield Global Multi-Sector Fixed Income Fund",
@@ -1352,7 +1352,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Tiger Financial Services Inc.",
@@ -1362,7 +1362,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI SmartData Enhanced Yield U.S. Equity Fund",
@@ -1372,7 +1372,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI SmartData International Equity Covered Call Fund",
@@ -1382,7 +1382,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI SmartData U.S. Equity Covered Call Fund",
@@ -1392,7 +1392,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Target 2032 Investment Grade Bond Fund",
@@ -1402,7 +1402,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Ultra Short-Term Fixed Income Fund",
@@ -1412,7 +1412,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Strategic Autocallable Income US Large Cap ETF (ZACU, ZACU.F, ZACU.U)",
@@ -1422,7 +1422,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X 1-10 Year Canadian Corporate Bond Index ETF",
@@ -1432,7 +1432,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X 3-10 Year U.S. Treasury Bond Index ETF (TMTX, TMTX.F, TMTX.U)",
@@ -1442,7 +1442,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Artificial Intelligence Memory Index ETF",
@@ -1452,7 +1452,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Asia Semiconductor Index ETF",
@@ -1462,7 +1462,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Canadian Universe Bond Index ETF",
@@ -1472,7 +1472,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Korea KOSPI 200 Index ETF",
@@ -1482,7 +1482,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X S&P/TSX Capped Composite Index ETF",
@@ -1492,7 +1492,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Santacruz Silver Mining Ltd.",
@@ -1502,7 +1502,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Q International Dividend ETF",
@@ -1512,7 +1512,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CI Munro International Growth Equity Fund",
@@ -1522,7 +1522,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced Aerospace and Defense HighShares ETF",
@@ -1532,7 +1532,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://bladeresources.com/",
@@ -1542,7 +1542,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Enhanced U.S. Equity HighShares ETF",
@@ -1552,7 +1552,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.brutusmining.com",
@@ -1562,7 +1562,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.powerleaves.com",
@@ -1572,7 +1572,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Westcourt Hamilton Yield Portfolio ETF",
@@ -1582,7 +1582,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Corton Rosenberg Global Macro Fund",
@@ -1592,7 +1592,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Corton Theta TM Alpha Fund",
@@ -1602,7 +1602,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vanguard Global Core-Plus Bond ETF",
@@ -1612,7 +1612,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.pelican.ai",
@@ -1622,7 +1622,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC Balanced Asset Allocation ETF",
@@ -1632,7 +1632,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC Growth Asset Allocation ETF",
@@ -1642,7 +1642,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC World Equity ETF",
@@ -1652,7 +1652,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Asset-Backed Securities ETF (ZABS, ZABS.F, ZABS.U)",
@@ -1662,7 +1662,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brookfield Infrastructure L.P.",
@@ -1672,7 +1672,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "New Found Gold Corp.",
@@ -1682,7 +1682,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.synergymetalscorp.com",
@@ -1692,7 +1692,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.kraitminerals.com",
@@ -1702,7 +1702,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.altheacopper.com",
@@ -1712,7 +1712,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve Global Defense & Aerospace Index ETF",
@@ -1722,7 +1722,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://caldwellinvestment.com/",
@@ -1732,7 +1732,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Target 2031 Investment Grade Bond Fund",
@@ -1742,7 +1742,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://caldwellinvestment.com/",
@@ -1752,7 +1752,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve NASDAQ Technology UltraYield ETF",
@@ -1762,7 +1762,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.fields-of-gold.co/",
@@ -1772,7 +1772,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Talamore Mining Corp.",
@@ -1782,7 +1782,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "http://www.biomindlabs.com",
@@ -1792,7 +1792,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.goldcoastresource.com/",
@@ -1802,7 +1802,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://aitenders.com/",
@@ -1812,7 +1812,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "iShares Core MSCI All-International Equity Index ETF",
@@ -1822,7 +1822,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "iShares Equity + Bitcoin ETF Portfolio",
@@ -1832,7 +1832,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://radianturanium.com/",
@@ -1842,7 +1842,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Edge Copper Corporation",
@@ -1852,7 +1852,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Purpose Structured Equity Yield Fund",
@@ -1862,7 +1862,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://lynxresourcescorp.com/",
@@ -1872,7 +1872,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Cadillac Mines Corporation",
@@ -1882,7 +1882,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.scotiametals.com",
@@ -1892,7 +1892,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Amap\u00e1 Minerals Holdings Inc.",
@@ -1902,7 +1902,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO Credit Stress Opportunities ETF",
@@ -1912,7 +1912,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Northern Discovery Metals Corp.",
@@ -1922,7 +1922,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian i3 AI Technology and Innovation Fund",
@@ -1932,7 +1932,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://centenariogold.com/",
@@ -1942,7 +1942,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "IA Clarington International Multifactor Equity Fund",
@@ -1952,7 +1952,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.generationuranium.com",
@@ -1962,7 +1962,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Abitibi Greenstone Gold Corp.",
@@ -1972,7 +1972,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Axion Minerals Corp",
@@ -1982,7 +1982,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.silverponyresources.com",
@@ -1992,7 +1992,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Capital Group Global Developed Equity Select ETF (Canada)",
@@ -2002,7 +2002,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Capital Group International Developed Equity Select ETF (Canada)",
@@ -2012,7 +2012,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Capital Group U.S. Equity Select ETF (Canada)",
@@ -2022,7 +2022,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest International High Income Shares ETF",
@@ -2032,7 +2032,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Karus Mining Inc.",
@@ -2042,7 +2042,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "New Aurora Metals Corp.",
@@ -2052,7 +2052,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://copperone.com",
@@ -2062,7 +2062,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton U.S. Equity HighPay ETF",
@@ -2072,7 +2072,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton Utilities & Infrastructure HighPay ETF",
@@ -2082,7 +2082,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.secur3d.ai",
@@ -2092,7 +2092,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve Canadian Financials Yield Fund",
@@ -2102,7 +2102,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve Canadian Utilities Yield Fund",
@@ -2112,7 +2112,7 @@
       "sector": "Energy",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI SmartData Canadian Equity Fund",
@@ -2122,7 +2122,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Phoenix Metals Corp.",
@@ -2132,7 +2132,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://elsenutrition.com/",
@@ -2142,7 +2142,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Madison US Large Cap ETF",
@@ -2152,7 +2152,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Madison US Mid Cap ETF",
@@ -2162,7 +2162,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Premium Yield Gold ETF",
@@ -2172,7 +2172,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mining Americas Inc.",
@@ -2182,7 +2182,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Honeywell Aerospace CDR (CAD Hedged)",
@@ -2192,7 +2192,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.bighornmetals.ca",
@@ -2202,7 +2202,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Active Canadian Bond Universe ETF",
@@ -2212,7 +2212,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Canadian Equity Leaders ETF",
@@ -2222,7 +2222,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Global Opportunities ETF",
@@ -2232,7 +2232,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Custom Health Holdings Inc.",
@@ -2242,7 +2242,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Magna Mining Inc.",
@@ -2252,7 +2252,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mulvihill Split Capital Share ETF",
@@ -2262,7 +2262,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mulvihill Split Preferred Share ETF",
@@ -2272,7 +2272,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "AGF Enhanced U.S. Income Plus Fund",
@@ -2282,7 +2282,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mulvihill Canadian Bank ETF",
@@ -2292,7 +2292,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Balanced ETF Portfolio",
@@ -2302,7 +2302,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Conservative ETF Portfolio",
@@ -2312,7 +2312,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Equity ETF Portfolio",
@@ -2322,7 +2322,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Growth ETF Portfolio",
@@ -2332,7 +2332,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Thematic Rotation ETF",
@@ -2342,7 +2342,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Purpose Global Resource Fund",
@@ -2352,7 +2352,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) AMD ETF",
@@ -2362,7 +2362,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) Micron ETF",
@@ -2372,7 +2372,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) SpaceX ETF",
@@ -2382,7 +2382,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Apotex Health Corp.",
@@ -2392,7 +2392,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian i3 Canadian Dividend Growth Fund",
@@ -2402,7 +2402,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian i3 Global Dividend Growth Fund",
@@ -2412,7 +2412,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Hemlo Mining Corp.",
@@ -2422,7 +2422,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint SpaceX HighShares ETF",
@@ -2432,7 +2432,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest SpaceX Enhanced High Income Shares ETF",
@@ -2442,7 +2442,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SpaceX CDR (CAD Hedged)",
@@ -2452,7 +2452,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "LunR Royalties Corp.",
@@ -2462,7 +2462,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Valor Gold Corp.",
@@ -2472,7 +2472,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Aureum Exploration Inc.",
@@ -2482,7 +2482,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://atlantico.energy/",
@@ -2492,7 +2492,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins Global Government Bond Index ETF",
@@ -2502,7 +2502,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.flowcap.com",
@@ -2512,7 +2512,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global Real Assets Trust",
@@ -2522,7 +2522,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vanguard Developed ex-North America Dividend Appreciation Index ETF",
@@ -2532,7 +2532,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vanguard U.S. High Dividend Yield Index ETF (CAD-hedged)",
@@ -2542,7 +2542,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Aduro Clean Technologies Inc.",
@@ -2552,7 +2552,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Counterpoint Global CIBC Global Permanence ETF",
@@ -2562,7 +2562,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Counterpoint Global CIBC International Permanence ETF",
@@ -2572,7 +2572,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Counterpoint Global CIBC U.S. Large Cap Growth ETF",
@@ -2582,7 +2582,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Counterpoint Global CIBC U.S. Small Cap Growth ETF",
@@ -2592,7 +2592,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) HOOD ETF",
@@ -2602,7 +2602,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) META ETF",
@@ -2612,7 +2612,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyLong (2X) PLTR ETF",
@@ -2622,7 +2622,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Active U.S. Dividend ETF",
@@ -2632,7 +2632,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "JPMorgan Income Active ETF",
@@ -2642,7 +2642,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "http://www.avilaenergy.com",
@@ -2652,7 +2652,7 @@
       "sector": "Energy",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Abaxx Technologies Inc.",
@@ -2662,7 +2662,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Alternative Credit Opportunities Fund",
@@ -2672,7 +2672,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Cash Management Fund",
@@ -2682,7 +2682,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Diversified Bond Fund",
@@ -2692,7 +2692,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Energy Fund",
@@ -2702,7 +2702,7 @@
       "sector": "Energy",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Energy Income Fund",
@@ -2712,7 +2712,7 @@
       "sector": "Energy",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Target Income Fund",
@@ -2722,7 +2722,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Silver Tiger Metals Inc.",
@@ -2732,7 +2732,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Alternative Bond Fund",
@@ -2742,7 +2742,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Emerging Markets Opportunities Fund",
@@ -2752,7 +2752,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Global Concentrated Value Fund",
@@ -2762,7 +2762,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Multi-Alt Balanced Fund",
@@ -2772,7 +2772,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Desjardins US Investment Grade Corporate Bond Index ETF",
@@ -2782,7 +2782,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.purecoremetals.com",
@@ -2792,7 +2792,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Enhanced All-In-One Commodity Producers Equity Covered Call ETF",
@@ -2802,7 +2802,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Enhanced Silver Miners Covered Call ETF",
@@ -2812,7 +2812,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X All-In-One Commodity Producers Equity Covered Call ETF",
@@ -2822,7 +2822,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X All-In-One Commodity Producers Equity ETF",
@@ -2832,7 +2832,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Silver Miners Covered Call ETF",
@@ -2842,7 +2842,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Silver Miners Index ETF",
@@ -2852,7 +2852,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Uranium Covered Call ETF",
@@ -2862,7 +2862,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "HIVE Digital Technologies Ltd.",
@@ -2872,7 +2872,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://nahomefinance.com/",
@@ -2882,7 +2882,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Meritage Tactical ETF Balanced Portfolio",
@@ -2892,7 +2892,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Meritage Tactical ETF Equity Portfolio",
@@ -2902,7 +2902,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Meritage Tactical ETF Growth Portfolio",
@@ -2912,7 +2912,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Meritage Tactical ETF Moderate Portfolio",
@@ -2922,7 +2922,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Canadian Bond Index Fund",
@@ -2932,7 +2932,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Canadian Equity Growth Fund",
@@ -2942,7 +2942,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Canadian Equity Index Fund",
@@ -2952,7 +2952,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI Diversified Emerging Markets Equity Fund",
@@ -2962,7 +2962,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI International Equity Index Fund",
@@ -2972,7 +2972,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI International Value Fund",
@@ -2982,7 +2982,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI SmartData Global Equity Fund",
@@ -2992,7 +2992,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NBI U.S. Equity Index Fund",
@@ -3002,7 +3002,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Alternative Commodities Pool",
@@ -3012,7 +3012,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Canadian Corporate Bond Fund",
@@ -3022,7 +3022,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Short Term Bond Fund",
@@ -3032,7 +3032,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TD Ultra Short Term Bond Fund",
@@ -3042,7 +3042,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Hamilton Canadian Equity YIELD MAXIMIZER\u2122 ETF",
@@ -3052,7 +3052,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Hamilton International Equity YIELD MAXIMIZER\u2122 ETF",
@@ -3062,7 +3062,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.yocale.ai",
@@ -3072,7 +3072,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Amphenol CDR (CAD Hedged)",
@@ -3082,7 +3082,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CoreWeave CDR (CAD Hedged)",
@@ -3092,7 +3092,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "D.R. Horton CDR (CAD Hedged)",
@@ -3102,7 +3102,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Freeport-McMoRan CDR (CAD Hedged)",
@@ -3112,7 +3112,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Intuit CDR (CAD Hedged)",
@@ -3122,7 +3122,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "KLA CDR (CAD Hedged)",
@@ -3132,7 +3132,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Lam Research CDR (CAD Hedged)",
@@ -3142,7 +3142,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Marvell Technology CDR (CAD Hedged)",
@@ -3152,7 +3152,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Northrop Grumman CDR (CAD Hedged)",
@@ -3162,7 +3162,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Quanta Services CDR (CAD Hedged)",
@@ -3172,7 +3172,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Sandisk CDR (CAD Hedged)",
@@ -3182,7 +3182,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Stryker CDR (CAD Hedged)",
@@ -3192,7 +3192,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "T-Mobile CDR (CAD Hedged)",
@@ -3202,7 +3202,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vertiv CDR (CAD Hedged)",
@@ -3212,7 +3212,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Western Digital CDR (CAD Hedged)",
@@ -3222,7 +3222,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "JPMorgan Nasdaq Equity Premium Income Active ETF - CAD Hedged",
@@ -3232,7 +3232,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "JPMorgan US Equity Premium Income Active ETF - CAD Hedged",
@@ -3242,7 +3242,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NG Energy International Corp. (GASX, GASX.WT.A, GAS)",
@@ -3252,7 +3252,7 @@
       "sector": "Energy",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X U.S. Infrastructure Development Index ETF",
@@ -3262,7 +3262,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Lumina Metals Corp.",
@@ -3272,7 +3272,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Space Tech Index ETF",
@@ -3282,7 +3282,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "ATEX Resources Inc.",
@@ -3292,7 +3292,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife Balanced ETF Portfolio",
@@ -3302,7 +3302,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife Conservative ETF Portfolio",
@@ -3312,7 +3312,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife Growth ETF Portfolio",
@@ -3322,7 +3322,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Walhalla Gold Corp.",
@@ -3332,7 +3332,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Great Red Lake Gold Corp.",
@@ -3342,7 +3342,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Predictive Discovery Limited",
@@ -3352,7 +3352,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.trulieve.com",
@@ -3362,7 +3362,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "First Trust Nasdaq\u00ae Clean Edge\u00ae Smart Grid Infrastructure ETF",
@@ -3372,7 +3372,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Alphabet HighShares ETF",
@@ -3382,7 +3382,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Intel HighShares ETF",
@@ -3392,7 +3392,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint NVIDIA HighShares ETF",
@@ -3402,7 +3402,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Palantir HighShares ETF",
@@ -3412,7 +3412,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Tesla HighShares ETF",
@@ -3422,7 +3422,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.qncor.ca",
@@ -3432,7 +3432,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Contango Silver & Gold Inc.",
@@ -3442,7 +3442,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "IA Clarington Global Multifactor Equity Fund",
@@ -3452,7 +3452,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "IA Clarington Thematic Innovation Class",
@@ -3462,7 +3462,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Celestica HighShares ETF",
@@ -3472,7 +3472,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Constellation Software CoreShares ETF",
@@ -3482,7 +3482,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Constellation Software HighShares ETF",
@@ -3492,7 +3492,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Ninepoint Kinross Gold HighShares ETF",
@@ -3502,7 +3502,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Elemental Royalty Corporation",
@@ -3512,7 +3512,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "TelyRx Holdings Inc.",
@@ -3522,7 +3522,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "RBC Canadian Equity ETF",
@@ -3532,7 +3532,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "RBC Target 2032 Canadian Corporate Bond ETF",
@@ -3542,7 +3542,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "RBC Target 2032 Canadian Government Bond ETF",
@@ -3552,7 +3552,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "RBC Target 2032 U.S. Corporate Bond ETF",
@@ -3562,7 +3562,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "RBC U.S. Large-Cap Equity ETF",
@@ -3572,7 +3572,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Elysian Mineral Exploration Corp.",
@@ -3582,7 +3582,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.americasuraniumcorp.com",
@@ -3592,7 +3592,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC Emerging Markets Equity ETF",
@@ -3602,7 +3602,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton Global Cash Flow Kings ETF",
@@ -3612,7 +3612,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Brompton Global Equity HighPay ETF",
@@ -3622,7 +3622,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Humilis Fundamental Opportunities ETF",
@@ -3632,7 +3632,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Humilis North American Dividend Growth ETF",
@@ -3642,7 +3642,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Humilis North American Tactical Equity Fund",
@@ -3652,7 +3652,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.icgsilverandgold.com",
@@ -3662,7 +3662,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Xanadu Quantum Technologies Limited",
@@ -3672,7 +3672,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Rockbridge Resources Inc.",
@@ -3682,7 +3682,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Bunker Hill Mining Corp.",
@@ -3692,7 +3692,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X NYSE 100 Index ETF",
@@ -3702,7 +3702,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Metatek-Group Ltd.",
@@ -3712,7 +3712,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Vanguard U.S. High Dividend Yield Index ETF",
@@ -3722,7 +3722,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "All-Canadian Oil & Gas ETF",
@@ -3732,7 +3732,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Clinch Resources Ltd.",
@@ -3742,7 +3742,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Volatus Aerospace Inc.",
@@ -3752,7 +3752,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC All-Equity Asset Allocation ETF",
@@ -3762,7 +3762,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Middlefield ActivEnergy Dividend Class",
@@ -3772,7 +3772,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Middlefield Income Plus Class",
@@ -3782,7 +3782,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Coeur Mining, Inc.",
@@ -3792,7 +3792,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Manulife CQS Multi Asset Credit Fund",
@@ -3802,7 +3802,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC Global Small Cap Value ETF",
@@ -3812,7 +3812,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC International Equity ETF",
@@ -3822,7 +3822,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.risenanooptics.com",
@@ -3832,7 +3832,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve All-in-One UltraYield ETF",
@@ -3842,7 +3842,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Trading Central Quant Canada 50 Equity Index ETF",
@@ -3852,7 +3852,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Trading Central Quant Europe 50 Equity Index ETF",
@@ -3862,7 +3862,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Trading Central Quant Global 50 Equity Index ETF",
@@ -3872,7 +3872,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Trading Central Quant U.S. 50 Equity Index ETF",
@@ -3882,7 +3882,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian Canadian Equity Income Fund",
@@ -3892,7 +3892,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian Fundamental Global Equity Fund",
@@ -3902,7 +3902,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Guardian Short Duration Bond Fund",
@@ -3912,7 +3912,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "AGT Food and Ingredients Inc.",
@@ -3922,7 +3922,7 @@
       "sector": "Consumer Defensive",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Cannara Biotech Inc.",
@@ -3932,7 +3932,7 @@
       "sector": "Healthcare",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Silver Mountain Resources Inc. (AGMR, AGMR.WT.B)",
@@ -3942,7 +3942,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://nahomefinance.com/",
@@ -3952,7 +3952,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://nahomefinance.com/",
@@ -3962,7 +3962,7 @@
       "sector": "Industrials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Beaumont Exploration Corp.",
@@ -3972,7 +3972,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC Canadian Equity ETF",
@@ -3982,7 +3982,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC U.S. All-Cap Equity ETF",
@@ -3992,7 +3992,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC U.S. Large Cap Value ETF",
@@ -4002,7 +4002,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Avantis CIBC U.S. Small Cap Value ETF",
@@ -4012,7 +4012,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "NetraMark Holdings Inc.",
@@ -4022,7 +4022,7 @@
       "sector": "",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Rua Gold Inc.",
@@ -4032,7 +4032,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Russell Investments Core Plus Fixed Income ETF",
@@ -4042,7 +4042,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Russell Investments Fallen Angels ETF",
@@ -4052,7 +4052,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Russell Investments Multi-Factor Canadian Equity Pool",
@@ -4062,7 +4062,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Russell Investments Multi-Factor International Equity Pool",
@@ -4072,7 +4072,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Russell Investments Multi-Factor US Equity Pool",
@@ -4082,7 +4082,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie Global Value ETF",
@@ -4092,7 +4092,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie GQE Global Balanced ETF",
@@ -4102,7 +4102,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie US All Cap Growth ETF",
@@ -4112,7 +4112,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Mackenzie US Value ETF",
@@ -4122,7 +4122,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Purpose Credit Opportunities Class",
@@ -4132,7 +4132,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.bahiametals.com/",
@@ -4142,7 +4142,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.redwoodai.com",
@@ -4152,7 +4152,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Maximus Metals Inc.",
@@ -4162,7 +4162,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO MSCI Canada IMI High Dividend Yield Index ETF",
@@ -4172,7 +4172,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO MSCI EAFE Small-Mid Cap Index ETF",
@@ -4182,7 +4182,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "BMO MSCI USA Equal Weight Index ETF (ZEQL, ZEQL.F, ZEQL.U)",
@@ -4192,7 +4192,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Roxmore Resources Inc.",
@@ -4202,7 +4202,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyShort (-2X) COIN ETF",
@@ -4212,7 +4212,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SavvyShort (-2X) MSTR ETF",
@@ -4222,7 +4222,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Blossom Gold Inc.",
@@ -4232,7 +4232,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Middlefield Short Duration Bond Plus ETF",
@@ -4242,7 +4242,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SLGI MFS Blended Research Low Vol Global Fund",
@@ -4252,7 +4252,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "SLGI MFS Blended Research Low Vol International Fund",
@@ -4262,7 +4262,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity American Equity Fund",
@@ -4272,7 +4272,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Fidelity Global Opportunities Long/Short Fund",
@@ -4282,7 +4282,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "JPMorgan International Developed Equity Active ETF",
@@ -4292,7 +4292,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CI Balanced+ Asset Allocation ETF Fund",
@@ -4302,7 +4302,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "CI Equity+ Asset Allocation ETF Fund",
@@ -4312,7 +4312,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Alaros Exploration Inc.",
@@ -4322,7 +4322,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.titantechnologycorp.com",
@@ -4332,7 +4332,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "PIMCO Managed Balanced Portfolio",
@@ -4342,7 +4342,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Global X Tokenization Ecosystem Index ETF",
@@ -4352,7 +4352,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "HAMILTON CHAMPIONS\u2122 U.S. Technology Index ETF",
@@ -4362,7 +4362,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "HAMILTON CHAMPIONS\u2122 Utilities Index ETF",
@@ -4372,7 +4372,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Premium Yield Canadian Bank ETF",
@@ -4382,7 +4382,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Premium Yield Enhanced ETF",
@@ -4392,7 +4392,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "First Trust Bloomberg Nuclear Power ETF",
@@ -4402,7 +4402,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Evolve International Equity UltraYield ETF",
@@ -4412,7 +4412,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Block Enhanced High Income Shares ETF",
@@ -4422,7 +4422,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest CrowdStrike Enhanced High Income Shares ETF",
@@ -4432,7 +4432,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest JnJ Enhanced High Income Shares ETF",
@@ -4442,7 +4442,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest JPHE Enhanced High Income Shares ETF",
@@ -4452,7 +4452,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Novo Enhanced High Income Shares ETF",
@@ -4462,7 +4462,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Harvest Oracle Enhanced High Income Shares ETF",
@@ -4472,7 +4472,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Moat Active Premium Yield ETF",
@@ -4482,7 +4482,7 @@
       "sector": "ETF / Fund",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "Lysander-Canso U.S. Corporate Value Bond Fund",
@@ -4492,7 +4492,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "AGF American Growth Fund",
@@ -4502,7 +4502,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "AGF Global Select Fund",
@@ -4512,7 +4512,7 @@
       "sector": "Financial Services",
       "status": "Listed",
       "source": "https://www.tsx.com/en/news/new-company-listings",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.upsidegoldcorp.com",
@@ -4522,7 +4522,7 @@
       "sector": "Mining & Materials",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "company": "https://www.predictiv.ai/",
@@ -4532,7 +4532,7 @@
       "sector": "Technology",
       "status": "Listed",
       "source": "https://thecse.com/listing/listed-companies/",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     }
   ]
 }
