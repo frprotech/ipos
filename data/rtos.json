@@ -1,9 +1,19 @@
 {
-  "updated_at": "2026-12-22T01:03:22+00:00",
+  "updated_at": "2026-12-22T14:41:03+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Fulcrum Therapeutics, Inc.",
+      "old_ticker": "FULC",
+      "new_name": "Fulcrum Slate Medicines, Inc.",
+      "new_ticker": "SLTE",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680581&type=8-K"
+    },
     {
       "exchange": "CSE",
       "old_name": "",
@@ -13,16 +23,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-19",
       "source": "https://thecse.com/bulletin/2026-1219-name-and-symbol-change-bighorn-metals-corp-hrny"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Australian Mines Limited",
-      "old_ticker": "AUZ",
-      "new_name": "First Scandium Limited",
-      "new_ticker": "FSD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-18",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -75,26 +75,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Discovery Alaska Limited",
-      "old_ticker": "DAF",
-      "new_name": "Discovery Resources Ltd",
-      "new_ticker": "DAF",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-08",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Recharge Metals Limited",
-      "old_ticker": "REC",
-      "new_name": "Hornet Minerals Ltd",
-      "new_ticker": "HN8",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-08",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "STANDARD BIOTOOLS INC.",
       "old_ticker": "LAB",
@@ -113,66 +93,6 @@
       "change_type": "Name Change",
       "date": "2026-12-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002102713&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Powerhouse Ventures Limited",
-      "old_ticker": "PVL",
-      "new_name": "Powerhouse Capital Partners Ltd",
-      "new_ticker": "PCP",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Regener8 Resources NL",
-      "old_ticker": "R8R",
-      "new_name": "Sava Resources NL",
-      "new_ticker": "SVA",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Impact Minerals Limited",
-      "old_ticker": "IPT",
-      "new_name": "Altrica Advanced Materials Limited",
-      "new_ticker": "AXM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Koonenberry Gold Limited",
-      "old_ticker": "KNB",
-      "new_name": "Gilmore Metals Limited",
-      "new_ticker": "GLM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "High-Tech Metals Limited",
-      "old_ticker": "HTM",
-      "new_name": "Beyond Discovery Limited",
-      "new_ticker": "BYD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Emyria Limited",
-      "old_ticker": "EMD",
-      "new_name": "Empax Group Ltd",
-      "new_ticker": "EMD",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -205,26 +125,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001882198&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Accelerate Resources Limited",
-      "old_ticker": "AX8",
-      "new_name": "Mango Metals Limited",
-      "new_ticker": "MNO",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-01",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Aeeris Ltd",
-      "old_ticker": "AER",
-      "new_name": "Blue Horizon Intel Ltd",
-      "new_ticker": "BHI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-01",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -255,26 +155,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001879754&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "International Graphite Limited",
-      "old_ticker": "IG6",
-      "new_name": "IG6 Advanced Materials Limited",
-      "new_ticker": "IG6",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-30",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "VRX Silica Limited",
-      "old_ticker": "VRX",
-      "new_name": "Ortus Minerals Ltd",
-      "new_ticker": "ORT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-30",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Super League Enterprise, Inc.",
       "old_ticker": "",
@@ -283,36 +163,6 @@
       "change_type": "Name Change",
       "date": "2026-11-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001621672&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "OD6 Metals Limited",
-      "old_ticker": "OD6",
-      "new_name": "Adaven Limited",
-      "new_ticker": "ADA",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-26",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Teaminvest Private Group Limited",
-      "old_ticker": "TIP",
-      "new_name": "Teaminvest Group Limited",
-      "new_ticker": "TIP",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-25",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Impedimed Limited",
-      "old_ticker": "IPD",
-      "new_name": "Sozohealth Holdings Limited",
-      "new_ticker": "SZH",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-25",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -333,16 +183,6 @@
       "change_type": "Name Change",
       "date": "2026-11-25",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631487&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Fortifai Ltd",
-      "old_ticker": "FTI",
-      "new_name": "NOL8 Ltd",
-      "new_ticker": "NL8",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-24",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -383,16 +223,6 @@
       "change_type": "Name Change",
       "date": "2026-11-23",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002094256&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "NAOS Ex-50 Opportunities Company Limited",
-      "old_ticker": "NAC",
-      "new_name": "NAOS Founders & Owners Company Limited",
-      "new_ticker": "NAC",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-20",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -505,26 +335,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001739410&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Blaze Minerals Limited",
-      "old_ticker": "BLZ",
-      "new_name": "Silverback Minerals Limited",
-      "new_ticker": "SBK",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-11",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Southern Cross Media Group Limited",
-      "old_ticker": "SXL",
-      "new_name": "Seven Media Group Limited",
-      "new_ticker": "SMG",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-10",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Olema Pharmaceuticals, Inc.",
       "old_ticker": "",
@@ -533,16 +343,6 @@
       "change_type": "Name Change",
       "date": "2026-11-10",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001750284&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Gibb River Diamonds Limited",
-      "old_ticker": "GIB",
-      "new_name": "GIB Mining Limited",
-      "new_ticker": "GIB",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -557,10 +357,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Ohmyhome Ltd",
-      "old_ticker": "",
+      "old_ticker": "OMH",
       "new_name": "Ohmyswift Ltd",
-      "new_ticker": "OMH",
-      "change_type": "Name Change",
+      "new_ticker": "OMSW",
+      "change_type": "Name & Symbol Change",
       "date": "2026-11-09",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944902&type=8-K"
     },
@@ -595,16 +395,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001929908&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Hiremii Limited",
-      "old_ticker": "HMI",
-      "new_name": "AQYR LTD",
-      "new_ticker": "AQ1",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "MODINE MANUFACTURING CO",
       "old_ticker": "",
@@ -625,16 +415,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074973&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Askari Metals Limited",
-      "old_ticker": "AS2",
-      "new_name": "Highland Metals Limited",
-      "new_ticker": "HLM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "CCH Holdings Ltd",
       "old_ticker": "CCHH",
@@ -643,16 +423,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-11-03",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074123&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Magellan Financial Group Limited",
-      "old_ticker": "MFG",
-      "new_name": "Barrenjoey Group Limited",
-      "new_ticker": "BJY",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-11-02",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -725,16 +495,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000818850&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Neuroscientific Biopharmaceuticals Ltd",
-      "old_ticker": "NSB",
-      "new_name": "Miro Sciences Ltd",
-      "new_ticker": "MSX",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-28",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "DS SMITH LTD",
       "old_ticker": "",
@@ -765,16 +525,6 @@
       "source": "https://thecse.com/bulletin/2026-1027-symbol-change-flow-capital-corp-fw"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Castle Minerals Limited",
-      "old_ticker": "CDT",
-      "new_name": "Terranova Metals Ltd",
-      "new_ticker": "TNM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-26",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Brera Holdings PLC",
       "old_ticker": "",
@@ -793,16 +543,6 @@
       "change_type": "Name Change",
       "date": "2026-10-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807887&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Liberty Metals Ltd",
-      "old_ticker": "LIB",
-      "new_name": "El Dorado Goldfields Limited",
-      "new_ticker": "EDO",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-23",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -873,16 +613,6 @@
       "change_type": "Name Change",
       "date": "2026-10-16",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001370416&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Galilee Energy Limited",
-      "old_ticker": "GLL",
-      "new_name": "Gulf Stream Energy Ltd",
-      "new_ticker": "GSE",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-15",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -973,16 +703,6 @@
       "change_type": "Name Change",
       "date": "2026-10-09",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662774&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Minrex Resources Limited",
-      "old_ticker": "MRR",
-      "new_name": "Northstone Resources Limited",
-      "new_ticker": "NRL",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-10-06",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -1105,26 +825,6 @@
       "source": "https://thecse.com/bulletin/2026-0930-symbol-change-inactive-designation-mary-agrotechnologies-inc-mary"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Straker Limited",
-      "old_ticker": "STG",
-      "new_name": "Arbitr Group Limited",
-      "new_ticker": "AGT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-29",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "BPH Global Ltd",
-      "old_ticker": "BP8",
-      "new_name": "Ocean Sciences Ltd",
-      "new_ticker": "OSS",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-29",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -1165,16 +865,6 @@
       "source": "https://thecse.com/bulletin/2026-0926-name-and-symbol-change-pegmatite-one-lithium-and-gold-corp-pga"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Kantra Copper Ltd",
-      "old_ticker": "KAN",
-      "new_name": "Kantra Copper Limited",
-      "new_ticker": "KAN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-25",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "FG Nexus Inc.",
       "old_ticker": "FGCPP",
@@ -1203,16 +893,6 @@
       "change_type": "Name Change",
       "date": "2026-09-22",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001846416&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "EV Resources Limited",
-      "old_ticker": "EVR",
-      "new_name": "Antimony Resources Limited",
-      "new_ticker": "ANT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-21",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -1285,16 +965,6 @@
       "source": "https://thecse.com/bulletin/2026-0910-name-and-symbol-change-spirit-blockchain-capital-inc-spir"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Predictive Discovery Limited",
-      "old_ticker": "PDI",
-      "new_name": "PDI Gold Limited",
-      "new_ticker": "PDI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -1323,16 +993,6 @@
       "change_type": "Name Change",
       "date": "2026-09-09",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001595353&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Klevo Rewards Limited",
-      "old_ticker": "KLV",
-      "new_name": "Klevo Group Limited",
-      "new_ticker": "KLV",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-07",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -1383,36 +1043,6 @@
       "change_type": "Name Change",
       "date": "2026-09-03",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001938865&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Cosmos Exploration Limited",
-      "old_ticker": "C1X",
-      "new_name": "Eau Lithium Ltd",
-      "new_ticker": "EAU",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-02",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Web Travel Group Limited",
-      "old_ticker": "WEB",
-      "new_name": "WebBeds Group Limited",
-      "new_ticker": "WEB",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-01",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Hillgrove Resources Limited",
-      "old_ticker": "HGO",
-      "new_name": "Kantra Copper Ltd",
-      "new_ticker": "KAN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-09-01",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -1535,16 +1165,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001735556&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Metalstech Ltd",
-      "old_ticker": "MTC",
-      "new_name": "Global Gold Mining Limited",
-      "new_ticker": "GGM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-25",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -1655,16 +1275,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002000756&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Godolphin Resources Limited",
-      "old_ticker": "GRL",
-      "new_name": "Orbit Resources Limited",
-      "new_ticker": "OBT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-19",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Adlai Nortye Ltd.",
       "old_ticker": "",
@@ -1705,16 +1315,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001518557&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Iris Metals Limited",
-      "old_ticker": "IR1",
-      "new_name": "Palisade Metals Ltd",
-      "new_ticker": "PM1",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-18",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -1733,16 +1333,6 @@
       "change_type": "Name Change",
       "date": "2026-08-17",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002041208&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Pacgold Limited",
-      "old_ticker": "PGO",
-      "new_name": "Broken Hill Gold Ltd",
-      "new_ticker": "BH6",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-08-14",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -1965,46 +1555,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001716770&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Elanor Investors Group",
-      "old_ticker": "ENN",
-      "new_name": "Kyron Capital Group",
-      "new_ticker": "KYN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-29",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Zinc of Ireland NL",
-      "old_ticker": "ZMI",
-      "new_name": "Zinc of Ireland Limited",
-      "new_ticker": "ZMI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-28",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Dragon Mountain Gold Limited",
-      "old_ticker": "DMG",
-      "new_name": "Everflow Resources Ltd",
-      "new_ticker": "EFR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-28",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Harvest Technology Group Ltd",
-      "old_ticker": "HTG",
-      "new_name": "Nodestream Ltd",
-      "new_ticker": "NS1",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-27",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -2023,16 +1573,6 @@
       "change_type": "Name Change",
       "date": "2026-07-24",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001566044&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Variscan Mines Limited",
-      "old_ticker": "VAR",
-      "new_name": "Altoro Metals Limited",
-      "new_ticker": "ARO",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-23",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -2105,26 +1645,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=319985&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Advanced Energy Minerals Ltd",
-      "old_ticker": "AEM",
-      "new_name": "Advanced Engineered Materials Ltd",
-      "new_ticker": "AEM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-17",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Belararox Limited",
-      "old_ticker": "BRX",
-      "new_name": "Vantage Metals Limited",
-      "new_ticker": "VAN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-17",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "TSXV",
       "old_name": "Ronin Ventures Corp.",
       "old_ticker": "RVC.P",
@@ -2143,16 +1663,6 @@
       "change_type": "Symbol Change",
       "date": "2026-07-17",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=319967&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Alicanto Minerals Limited",
-      "old_ticker": "AQI",
-      "new_name": "Sinclair Gold Ltd",
-      "new_ticker": "SGC",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-16",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -2295,26 +1805,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=319867&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Opthea Limited",
-      "old_ticker": "OPT",
-      "new_name": "Ceryvyn Therapeutics Limited",
-      "new_ticker": "CYV",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Meteoric Resources NL",
-      "old_ticker": "MEI",
-      "new_name": "Meteoric Resources Limited",
-      "new_ticker": "MEI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Greenidge Generation Holdings Inc.",
       "old_ticker": "",
@@ -2333,16 +1823,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-07-08",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002016072&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Bioxyne Limited",
-      "old_ticker": "BXN",
-      "new_name": "BLS Pharmaceuticals Limited",
-      "new_ticker": "BLS",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-07",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -2373,16 +1853,6 @@
       "change_type": "Name Change",
       "date": "2026-07-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001563568&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Abacus Storage King",
-      "old_ticker": "ASK",
-      "new_name": "Storage King Group",
-      "new_ticker": "SKG",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-07-06",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -2595,16 +2065,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=319246&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Corella Resources Ltd",
-      "old_ticker": "CR9",
-      "new_name": "Maverick Minerals Australia Ltd",
-      "new_ticker": "M96",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-23",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Live Oak Acquisition Corp. V",
       "old_ticker": "TMSWW",
@@ -2725,16 +2185,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830081&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Hydrocarbon Dynamics Limited",
-      "old_ticker": "HCD",
-      "new_name": "Great Bear Exploration Ltd",
-      "new_ticker": "GBL",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-16",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Sensei Biotherapeutics, Inc.",
       "old_ticker": "",
@@ -2805,16 +2255,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895447&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Asian Battery Metals PLC",
-      "old_ticker": "AZ9",
-      "new_name": "Azzuro Resources PLC",
-      "new_ticker": "AZ9",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-10",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "TSXV",
       "old_name": "Gratomic Inc.",
       "old_ticker": "GRAT",
@@ -2833,16 +2273,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-06-10",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=318846&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Yari Minerals Limited",
-      "old_ticker": "YAR",
-      "new_name": "Yari Resources Ltd",
-      "new_ticker": "YAR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
@@ -2973,16 +2403,6 @@
       "change_type": "Symbol Change",
       "date": "2026-06-04",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=318569&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Lithium Energy Limited",
-      "old_ticker": "LEL",
-      "new_name": "LE Minerals Limited",
-      "new_ticker": "LEL",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-06-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "TSXV",
@@ -3145,16 +2565,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=318047&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Ardiden Ltd",
-      "old_ticker": "ADV",
-      "new_name": "Lac Gold Limited",
-      "new_ticker": "LAC",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-26",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "NL INDUSTRIES INC",
       "old_ticker": "",
@@ -3295,26 +2705,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002105398&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Enegex Limited",
-      "old_ticker": "ENX",
-      "new_name": "Famien Resources Limited",
-      "new_ticker": "FMN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-19",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Premier1 Lithium Limited",
-      "old_ticker": "PLC",
-      "new_name": "PLC Resources Limited",
-      "new_ticker": "PLC",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-19",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Inspira Technologies OXY B.H.N. Ltd",
       "old_ticker": "",
@@ -3333,16 +2723,6 @@
       "change_type": "Name Change",
       "date": "2026-05-19",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002067767&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Adelong Gold Limited",
-      "old_ticker": "ADG",
-      "new_name": "Amara Minerals Limited",
-      "new_ticker": "AM3",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-15",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -3485,16 +2865,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001854270&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Aneka Tambang (Persero) TBK (PT)",
-      "old_ticker": "ATM",
-      "new_name": "PT Antam (Persero) Tbk",
-      "new_ticker": "ATM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-07",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Fidelis Insurance Holdings Ltd",
       "old_ticker": "",
@@ -3503,16 +2873,6 @@
       "change_type": "Name Change",
       "date": "2026-05-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001636639&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "GreenHy2 Limited",
-      "old_ticker": "H2G",
-      "new_name": "H2G Limited",
-      "new_ticker": "H2G",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-05-06",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -3775,26 +3135,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=316547&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "BMG Resources Limited",
-      "old_ticker": "BMG",
-      "new_name": "WA Gold Limited",
-      "new_ticker": "WAU",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-22",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Kairos Minerals Limited",
-      "old_ticker": "KAI",
-      "new_name": "Pilbara Gold Limited",
-      "new_ticker": "PGL",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-22",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "ASGN Inc",
       "old_ticker": "",
@@ -3883,16 +3223,6 @@
       "change_type": "Name Change",
       "date": "2026-04-15",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001874252&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Horizon Minerals Limited",
-      "old_ticker": "HRZ",
-      "new_name": "Maritana Minerals Limited",
-      "new_ticker": "MRT",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-04-13",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -4045,16 +3375,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=315449&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "PVW Resources Limited",
-      "old_ticker": "PVW",
-      "new_name": "Union Star Metals Ltd",
-      "new_ticker": "USM",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-03-25",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Pelican Holdco, Inc.",
       "old_ticker": "GLNDW",
@@ -4113,26 +3433,6 @@
       "change_type": "Symbol Change",
       "date": "2026-03-21",
       "source": "https://thecse.com/bulletin/2026-0321-symbol-change-inactive-designation-sbd-capital-corp-sbd"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "South Harz Potash Ltd",
-      "old_ticker": "SHP",
-      "new_name": "Turnstone Resources Ltd",
-      "new_ticker": "TSR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-03-20",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "AuMake Limited",
-      "old_ticker": "AUK",
-      "new_name": "Xenitra Limited",
-      "new_ticker": "XEN",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-03-19",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -4355,16 +3655,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001941158&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Summit Minerals Limited",
-      "old_ticker": "SUM",
-      "new_name": "Western Ridge Resources Limited",
-      "new_ticker": "WRX",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-03-04",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -4383,16 +3673,6 @@
       "change_type": "Name Change",
       "date": "2026-03-04",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002083125&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Hancock & Gore Ltd",
-      "old_ticker": "HNG",
-      "new_name": "Schoolblazer Limited",
-      "new_ticker": "SBZ",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-03-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -4655,16 +3935,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002077709&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Inhalerx Limited",
-      "old_ticker": "IRX",
-      "new_name": "Nexalis Therapeutics Ltd",
-      "new_ticker": "NX1",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-17",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Enchanted Rock, Inc.",
       "old_ticker": "",
@@ -4733,16 +4003,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-02-17",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=312172&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "IPB Petroleum Limited",
-      "old_ticker": "IPB",
-      "new_name": "Forte Energy Limited",
-      "new_ticker": "FEL",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-13",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -4875,16 +4135,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=311887&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Elanor Commercial Property Fund",
-      "old_ticker": "ECF",
-      "new_name": "LDR Capital Property Fund",
-      "new_ticker": "LED",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Nukkleus Inc.",
       "old_ticker": "DFNSW",
@@ -4925,26 +4175,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=311407&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Cyclone Metals Limited",
-      "old_ticker": "CLE",
-      "new_name": "Iron Bear Resources Ltd",
-      "new_ticker": "IBR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Bastion Minerals Limited",
-      "old_ticker": "BMO",
-      "new_name": "Vita Resources NL",
-      "new_ticker": "VTA",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-03",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "SharpLink Gaming, Inc.",
       "old_ticker": "",
@@ -4975,16 +4205,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001788230&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "ENRG Elements Ltd",
-      "old_ticker": "EEL",
-      "new_name": "Barys Resources Limited",
-      "new_ticker": "BRY",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-02-02",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "SharonAI Holdings, Inc.",
       "old_ticker": "",
@@ -5013,16 +4233,6 @@
       "change_type": "Name Change",
       "date": "2026-01-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875355&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Eastern Metals Limited",
-      "old_ticker": "EMS",
-      "new_name": "Raptor Metals Ltd",
-      "new_ticker": "RAP",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-01-29",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -5083,6 +4293,16 @@
       "change_type": "Name Change",
       "date": "2026-01-28",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001898718&type=8-K"
+    },
+    {
+      "exchange": "ASX",
+      "old_name": "Noble Helium Limited",
+      "old_ticker": "NHE",
+      "new_name": "Genesis Elements Limited",
+      "new_ticker": "GE2",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-01-27",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NASDAQ",
@@ -5245,16 +4465,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001023994&type=8-K"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Manhattan Corporation Limited",
-      "old_ticker": "MHC",
-      "new_name": "Manhattan Gold Corporation Limited",
-      "new_ticker": "MHC",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-01-16",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "CSE",
       "old_name": "",
       "old_ticker": "",
@@ -5343,16 +4553,6 @@
       "change_type": "Name Change",
       "date": "2026-01-12",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785279&type=8-K"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Mount Burgess Mining NL",
-      "old_ticker": "MTB",
-      "new_name": "TalonX Resources Limited",
-      "new_ticker": "TXR",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-01-09",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "CSE",
@@ -5525,16 +4725,6 @@
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309306&CORRECTION_FLG=N&HC_FLAG1=checked"
     },
     {
-      "exchange": "ASX",
-      "old_name": "Equity Story Group Ltd",
-      "old_ticker": "EQS",
-      "new_name": "Aland Equity Group Limited",
-      "new_ticker": "AEG",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-29",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Safe & Green Development Corp",
       "old_ticker": "",
@@ -5555,6 +4745,16 @@
       "source": "https://thecse.com/bulletin/2025-1227-name-and-symbol-change-prudent-minerals-corp-prud"
     },
     {
+      "exchange": "ASX",
+      "old_name": "Haranga Resources Limited",
+      "old_ticker": "HAR",
+      "new_name": "American West Gold Ltd",
+      "new_ticker": "AWG",
+      "change_type": "Name & Symbol Change",
+      "date": "2025-12-24",
+      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
+    },
+    {
       "exchange": "TSXV",
       "old_name": "J4 VENTURES INC.",
       "old_ticker": "JJJJ.P",
@@ -5563,16 +4763,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-24",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309247&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Prospech Limited",
-      "old_ticker": "PRS",
-      "new_name": "European Resources Limited",
-      "new_ticker": "ERE",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-23",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
     },
     {
       "exchange": "NYSE",
