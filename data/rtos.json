@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:19:05+00:00",
+  "updated_at": "2026-12-22T01:03:22+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -56,16 +56,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "NextCure, Inc.",
-      "old_ticker": "NXTC",
-      "new_name": "Avere Therapeutics, Inc.",
-      "new_ticker": "AVRX",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-11",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Calisa Acquisition Corp",
       "old_ticker": "ALIS",
       "new_name": "Goodvision AI Holding Ltd",
@@ -73,6 +63,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026767&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "NextCure, Inc.",
+      "old_ticker": "NXTC",
+      "new_name": "Avere Therapeutics, Inc.",
+      "new_ticker": "AVRX",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-11",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
     },
     {
       "exchange": "ASX",
@@ -2916,16 +2916,6 @@
     },
     {
       "exchange": "NYSE",
-      "old_name": "FRESH DEL MONTE PRODUCE INC",
-      "old_ticker": "",
-      "new_name": "DEL MONTE CORP",
-      "new_ticker": "DMC",
-      "change_type": "Name Change",
-      "date": "2026-06-04",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047340&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
       "old_name": "Voyager Technologies, Inc./DE",
       "old_ticker": "",
       "new_name": "Voyager Technologies, Inc./TX",
@@ -2933,6 +2923,16 @@
       "change_type": "Name Change",
       "date": "2026-06-04",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001788060&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "FRESH DEL MONTE PRODUCE INC",
+      "old_ticker": "",
+      "new_name": "DEL MONTE CORP",
+      "new_ticker": "DMC",
+      "change_type": "Name Change",
+      "date": "2026-06-04",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047340&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -5175,16 +5175,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823144&type=8-K"
     },
     {
-      "exchange": "NYSE",
-      "old_name": "Fundrise Growth Tech Fund, LLC",
-      "old_ticker": "",
-      "new_name": "Fundrise Innovation Fund, LLC",
-      "new_ticker": "VCX",
-      "change_type": "Name Change",
-      "date": "2026-01-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001867090&type=8-K"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "MicroTransponder, Inc.",
       "old_ticker": "",
@@ -5193,6 +5183,16 @@
       "change_type": "Name Change",
       "date": "2026-01-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489993&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Fundrise Growth Tech Fund, LLC",
+      "old_ticker": "",
+      "new_name": "Fundrise Innovation Fund, LLC",
+      "new_ticker": "VCX",
+      "change_type": "Name Change",
+      "date": "2026-01-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001867090&type=8-K"
     },
     {
       "exchange": "CSE",
