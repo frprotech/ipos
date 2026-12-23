@@ -1,9 +1,19 @@
 {
-  "updated_at": "2026-12-22T23:35:37+00:00",
+  "updated_at": "2026-12-23T06:36:34+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Boundless Bio, Inc.",
+      "old_ticker": "",
+      "new_name": "Serapha Bio, Inc.",
+      "new_ticker": "BOLD",
+      "change_type": "Name Change",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782303&type=8-K"
+    },
     {
       "exchange": "NASDAQ",
       "old_name": "Fulcrum Therapeutics, Inc.",
@@ -37,10 +47,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "ODYSSEY MARINE EXPLORATION INC",
-      "old_ticker": "OMEX",
+      "old_ticker": "",
       "new_name": "American Ocean Minerals Corp",
       "new_ticker": "AOMC",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-12-16",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798528&type=8-K"
     },
@@ -166,6 +176,16 @@
     },
     {
       "exchange": "NASDAQ",
+      "old_name": "Bleichroeder Acquisition Corp. III",
+      "old_ticker": "BCCQU",
+      "new_name": "Inflection Point Mach X Bleichroeder Corp.",
+      "new_ticker": "BCCQ",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-11-25",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002128045&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
       "old_name": "Blink Charging Co.",
       "old_ticker": "",
       "new_name": "Blink Energy Co.",
@@ -267,10 +287,10 @@
     {
       "exchange": "NYSE",
       "old_name": "BLACK HILLS CORP /SD/",
-      "old_ticker": "BKH",
+      "old_ticker": "",
       "new_name": "Bright Horizon Energy Corp",
       "new_ticker": "HZN",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-16",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001130464&type=8-K"
     },
@@ -357,10 +377,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Ohmyhome Ltd",
-      "old_ticker": "OMH",
+      "old_ticker": "",
       "new_name": "Ohmyswift Ltd",
       "new_ticker": "OMSW",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-09",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944902&type=8-K"
     },
@@ -4803,36 +4823,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-23",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309025&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "Qudian Inc.",
-      "old_ticker": "",
-      "new_name": "High Templar Tech Ltd",
-      "new_ticker": "HTT",
-      "change_type": "Name Change",
-      "date": "2025-12-22",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692705&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "Santech Holdings Ltd",
-      "old_ticker": "",
-      "new_name": "BitVentures Ltd",
-      "new_ticker": "BVC",
-      "change_type": "Name Change",
-      "date": "2025-12-22",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785680&type=8-K"
-    },
-    {
-      "exchange": "TSXV",
-      "old_name": "FIRST NORDIC METALS CORP.",
-      "old_ticker": "FNM",
-      "new_name": "GOLDSKY RESOURCES CORP.",
-      "new_ticker": "GSKR",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-22",
-      "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=308807&CORRECTION_FLG=N&HC_FLAG1=checked"
     }
   ]
 }
