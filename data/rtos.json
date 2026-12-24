@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-23T23:33:49+00:00",
+  "updated_at": "2026-12-24T06:47:36+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Silicon Valley Acquisition Corp.",
+      "old_ticker": "SVAQU",
+      "new_name": "EigenQ Holdings, Inc",
+      "new_ticker": "SVAQ",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-23",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002085659&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Sol-Gel Technologies Ltd.",
+      "old_ticker": "",
+      "new_name": "Sol-Gel Therapeutics Ltd",
+      "new_ticker": "SLGL",
+      "change_type": "Name Change",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001684693&type=8-K"
+    },
     {
       "exchange": "NASDAQ",
       "old_name": "Boundless Bio, Inc.",
@@ -103,6 +123,16 @@
       "change_type": "Name Change",
       "date": "2026-12-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002102713&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Research Alliance Corp III",
+      "old_ticker": "",
+      "new_name": "Oak Hill Bio Inc.",
+      "new_ticker": "RACC",
+      "change_type": "Name Change",
+      "date": "2026-12-07",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002118032&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -4783,46 +4813,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-24",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309247&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "Grayscale Ethereum Trust ETF",
-      "old_ticker": "",
-      "new_name": "Grayscale Ethereum Staking ETF",
-      "new_ticker": "ETHE",
-      "change_type": "Name Change",
-      "date": "2025-12-23",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001725210&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "Grayscale Solana Trust ETF",
-      "old_ticker": "",
-      "new_name": "Grayscale Solana Staking ETF",
-      "new_ticker": "GSOL",
-      "change_type": "Name Change",
-      "date": "2025-12-23",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001896677&type=8-K"
-    },
-    {
-      "exchange": "NYSE",
-      "old_name": "Grayscale Ethereum Mini Trust ETF",
-      "old_ticker": "",
-      "new_name": "Grayscale Ethereum Staking Mini ETF",
-      "new_ticker": "ETH",
-      "change_type": "Name Change",
-      "date": "2025-12-23",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002020455&type=8-K"
-    },
-    {
-      "exchange": "TSXV",
-      "old_name": "Cavalry Capital Corp.",
-      "old_ticker": "CVY.P",
-      "new_name": "AE FUELS CORPORATION",
-      "new_ticker": "AEF",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-23",
-      "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309025&CORRECTION_FLG=N&HC_FLAG1=checked"
     }
   ]
 }
