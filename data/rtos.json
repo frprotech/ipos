@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:16:45+00:00",
+  "updated_at": "2026-12-25T07:03:20+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -4793,26 +4793,6 @@
       "change_type": "Name & Symbol Change",
       "date": "2025-12-27",
       "source": "https://thecse.com/bulletin/2025-1227-name-and-symbol-change-prudent-minerals-corp-prud"
-    },
-    {
-      "exchange": "ASX",
-      "old_name": "Haranga Resources Limited",
-      "old_ticker": "HAR",
-      "new_name": "American West Gold Ltd",
-      "new_ticker": "AWG",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-24",
-      "source": "https://www.asx.com.au/markets/market-resources/asx-codes-and-descriptors/asx-code-changes"
-    },
-    {
-      "exchange": "TSXV",
-      "old_name": "J4 VENTURES INC.",
-      "old_ticker": "JJJJ.P",
-      "new_name": "J4 VENTURES RESOURCES CORP.",
-      "new_ticker": "JJJJ",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-24",
-      "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309247&CORRECTION_FLG=N&HC_FLAG1=checked"
     }
   ]
 }
