@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:29:13+00:00",
+  "updated_at": "2026-12-28T23:02:58+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -26,16 +26,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Boundless Bio, Inc.",
-      "old_ticker": "",
-      "new_name": "Serapha Bio, Inc.",
-      "new_ticker": "BOLD",
-      "change_type": "Name Change",
-      "date": "2026-12-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782303&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Fulcrum Therapeutics, Inc.",
       "old_ticker": "FULC",
       "new_name": "Fulcrum Slate Medicines, Inc.",
@@ -43,6 +33,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680581&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Boundless Bio, Inc.",
+      "old_ticker": "",
+      "new_name": "Serapha Bio, Inc.",
+      "new_ticker": "BOLD",
+      "change_type": "Name Change",
+      "date": "2026-12-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782303&type=8-K"
     },
     {
       "exchange": "CSE",
@@ -86,16 +86,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Calisa Acquisition Corp",
-      "old_ticker": "ALIS",
-      "new_name": "Goodvision AI Holding Ltd",
-      "new_ticker": "GVAI",
-      "change_type": "Name & Symbol Change",
-      "date": "2026-12-11",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026767&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "NextCure, Inc.",
       "old_ticker": "NXTC",
       "new_name": "Avere Therapeutics, Inc.",
@@ -103,6 +93,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Calisa Acquisition Corp",
+      "old_ticker": "ALIS",
+      "new_name": "Goodvision AI Holding Ltd",
+      "new_ticker": "GVAI",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-11",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026767&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -795,16 +795,6 @@
       "source": "https://thecse.com/bulletin/2026-1003-name-change-king-global-ventures-inc-king"
     },
     {
-      "exchange": "NYSE",
-      "old_name": "Viking Acquisition Corp I",
-      "old_ticker": "",
-      "new_name": "NorthStar Earth & Space Enterprises, Inc.",
-      "new_ticker": "NSTR",
-      "change_type": "Name Change",
-      "date": "2026-10-02",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080023&type=8-K"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Wisekey International Holding S.A.",
       "old_ticker": "",
@@ -813,6 +803,16 @@
       "change_type": "Name Change",
       "date": "2026-10-02",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738699&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Viking Acquisition Corp I",
+      "old_ticker": "",
+      "new_name": "NorthStar Earth & Space Enterprises, Inc.",
+      "new_ticker": "NSTR",
+      "change_type": "Name Change",
+      "date": "2026-10-02",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080023&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -3675,16 +3675,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980845&type=8-K"
     },
     {
-      "exchange": "NYSE",
-      "old_name": "Phaos Technology (Cayman) Holdings Ltd",
-      "old_ticker": "",
-      "new_name": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
-      "new_ticker": "POAS",
-      "change_type": "Name Change",
-      "date": "2026-03-06",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002024258&type=8-K"
-    },
-    {
       "exchange": "NASDAQ",
       "old_name": "Medalist Diversified REIT, Inc.",
       "old_ticker": "",
@@ -3693,6 +3683,16 @@
       "change_type": "Name Change",
       "date": "2026-03-06",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001654595&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Phaos Technology (Cayman) Holdings Ltd",
+      "old_ticker": "",
+      "new_name": "PHAOS TECHNOLOGY HOLDINGS (CAYMAN) Ltd",
+      "new_ticker": "POAS",
+      "change_type": "Name Change",
+      "date": "2026-03-06",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002024258&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -4445,16 +4445,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823144&type=8-K"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "MicroTransponder, Inc.",
-      "old_ticker": "",
-      "new_name": "Mobia Medical, Inc.",
-      "new_ticker": "MOBI",
-      "change_type": "Name Change",
-      "date": "2026-01-21",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489993&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "Fundrise Growth Tech Fund, LLC",
       "old_ticker": "",
@@ -4463,6 +4453,16 @@
       "change_type": "Name Change",
       "date": "2026-01-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001867090&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "MicroTransponder, Inc.",
+      "old_ticker": "",
+      "new_name": "Mobia Medical, Inc.",
+      "new_ticker": "MOBI",
+      "change_type": "Name Change",
+      "date": "2026-01-21",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489993&type=8-K"
     },
     {
       "exchange": "CSE",
