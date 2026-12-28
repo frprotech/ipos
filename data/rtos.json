@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:41:51+00:00",
+  "updated_at": "2026-12-28T07:29:13+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -4783,16 +4783,6 @@
       "change_type": "Name Change",
       "date": "2025-12-29",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001959023&type=8-K"
-    },
-    {
-      "exchange": "CSE",
-      "old_name": "",
-      "old_ticker": "",
-      "new_name": "Prudent Minerals Corp",
-      "new_ticker": "PRUD",
-      "change_type": "Name & Symbol Change",
-      "date": "2025-12-27",
-      "source": "https://thecse.com/bulletin/2025-1227-name-and-symbol-change-prudent-minerals-corp-prud"
     }
   ]
 }
