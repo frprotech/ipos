@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:43:36+00:00",
+  "updated_at": "2026-12-29T20:30:10+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -37,10 +37,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Boundless Bio, Inc.",
-      "old_ticker": "",
+      "old_ticker": "BOLD",
       "new_name": "Serapha Bio, Inc.",
-      "new_ticker": "BOLD",
-      "change_type": "Name Change",
+      "new_ticker": "AATD",
+      "change_type": "Name & Symbol Change",
       "date": "2026-12-21",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782303&type=8-K"
     },
@@ -87,10 +87,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "NextCure, Inc.",
-      "old_ticker": "NXTC",
+      "old_ticker": "",
       "new_name": "Avere Therapeutics, Inc.",
       "new_ticker": "AVRX",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001661059&type=8-K"
     },
@@ -127,10 +127,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Research Alliance Corp III",
-      "old_ticker": "",
+      "old_ticker": "OAKH",
       "new_name": "Oak Hill Bio Inc.",
       "new_ticker": "RACC",
-      "change_type": "Name Change",
+      "change_type": "Name & Symbol Change",
       "date": "2026-12-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002118032&type=8-K"
     },
@@ -315,6 +315,16 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001787297&type=8-K"
     },
     {
+      "exchange": "NYSE",
+      "old_name": "NUVEEN MUNICIPAL INCOME FUND INC",
+      "old_ticker": "",
+      "new_name": "NUVEEN MUNICIPAL HIGH INCOME FUND INC",
+      "new_ticker": "NMI",
+      "change_type": "Name Change",
+      "date": "2026-11-19",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000830271&type=8-K"
+    },
+    {
       "exchange": "NASDAQ",
       "old_name": "GridAI Technologies Corp.",
       "old_ticker": "",
@@ -473,6 +483,26 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-11-04",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074973&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Nuveen AMT-Free Quality Municipal Income Fund",
+      "old_ticker": "",
+      "new_name": "Nuveen AMT-Free Municipal Income Fund",
+      "new_ticker": "NEA",
+      "change_type": "Name Change",
+      "date": "2026-11-03",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001195737&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Nuveen Quality Municipal Income Fund",
+      "old_ticker": "",
+      "new_name": "Nuveen Municipal Income Fund",
+      "new_ticker": "NAD",
+      "change_type": "Name Change",
+      "date": "2026-11-03",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001083839&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -1257,10 +1287,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Expion360 Inc.",
-      "old_ticker": "",
+      "old_ticker": "XPON",
       "new_name": "Expion Energy, Inc.",
-      "new_ticker": "XPON",
-      "change_type": "Name Change",
+      "new_ticker": "ENGY",
+      "change_type": "Name & Symbol Change",
       "date": "2026-08-24",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001894954&type=8-K"
     },
@@ -2127,10 +2157,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Live Oak Acquisition Corp. V",
-      "old_ticker": "TMSWW",
+      "old_ticker": "",
       "new_name": "Teamshares Inc",
       "new_ticker": "TMS",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-06-23",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002048951&type=8-K"
     },
