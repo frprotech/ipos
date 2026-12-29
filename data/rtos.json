@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:02:58+00:00",
+  "updated_at": "2026-12-29T07:43:36+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -223,6 +223,16 @@
       "change_type": "Name Change",
       "date": "2026-11-25",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001429764&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Atlas Trinity Tech Co., Ltd.",
+      "old_ticker": "",
+      "new_name": "Atlas Trinity Tech Ltd",
+      "new_ticker": "ATTT",
+      "change_type": "Name Change",
+      "date": "2026-11-25",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948443&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -898,7 +908,7 @@
       "exchange": "NASDAQ",
       "old_name": "Raytech Holding Ltd",
       "old_ticker": "",
-      "new_name": "Atlas Trinity Tech Co., Ltd.",
+      "new_name": "Atlas Trinity Tech Ltd",
       "new_ticker": "ATTT",
       "change_type": "Name Change",
       "date": "2026-09-28",
