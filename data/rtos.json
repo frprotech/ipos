@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:30:10+00:00",
+  "updated_at": "2026-12-30T07:22:20+00:00",
   "sources_failed": [
     "TSX"
   ],
@@ -97,10 +97,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Calisa Acquisition Corp",
-      "old_ticker": "ALIS",
+      "old_ticker": "",
       "new_name": "Goodvision AI Holding Ltd",
       "new_ticker": "GVAI",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-12-11",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026767&type=8-K"
     },
@@ -253,6 +253,16 @@
       "change_type": "Name Change",
       "date": "2026-11-24",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035201&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Singularity Future Technology Ltd.",
+      "old_ticker": "",
+      "new_name": "Compower Ltd.",
+      "new_ticker": "SGLY",
+      "change_type": "Name Change",
+      "date": "2026-11-24",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001422892&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -4736,16 +4746,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "FIBROGEN INC",
-      "old_ticker": "",
-      "new_name": "KYNTRA BIO, INC.",
-      "new_ticker": "KYNB",
-      "change_type": "Name Change",
-      "date": "2026-01-07",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Sunrise New Energy Co., Ltd.",
       "old_ticker": "",
       "new_name": "E-Power Inc.",
@@ -4753,6 +4753,16 @@
       "change_type": "Name Change",
       "date": "2026-01-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "FIBROGEN INC",
+      "old_ticker": "",
+      "new_name": "KYNTRA BIO, INC.",
+      "new_ticker": "KYNB",
+      "change_type": "Name Change",
+      "date": "2026-01-07",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
     },
     {
       "exchange": "CSE",
@@ -4813,16 +4823,6 @@
       "change_type": "Symbol Change",
       "date": "2025-12-31",
       "source": "http://infoventure.tsx.com/TSXVenture/TSXVentureHttpController?GetPage=NoticesContents&PO_ID=0&NOTICE_ID=309306&CORRECTION_FLG=N&HC_FLAG1=checked"
-    },
-    {
-      "exchange": "NASDAQ",
-      "old_name": "Safe & Green Development Corp",
-      "old_ticker": "",
-      "new_name": "RenX Enterprises Corp.",
-      "new_ticker": "RENX",
-      "change_type": "Name Change",
-      "date": "2025-12-29",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001959023&type=8-K"
     }
   ]
 }
