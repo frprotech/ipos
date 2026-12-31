@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-30T19:56:27+00:00",
+  "updated_at": "2026-12-31T07:27:04+00:00",
   "sources_failed": [
     "TSX"
   ],
   "rtos": [
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Pulmatrix, Inc.",
+      "old_ticker": "PULM",
+      "new_name": "Eos SENOLYTIX, Inc.",
+      "new_ticker": "MTXL",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-29",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001574235&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Werewolf Therapeutics, Inc.",
+      "old_ticker": "AMBX",
+      "new_name": "Ambros Therapeutics, Inc.",
+      "new_ticker": "HOWL",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-12-29",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785530&type=8-K"
+    },
     {
       "exchange": "NASDAQ",
       "old_name": "Silicon Valley Acquisition Corp.",
@@ -207,9 +227,9 @@
     {
       "exchange": "NASDAQ",
       "old_name": "Bleichroeder Acquisition Corp. III",
-      "old_ticker": "BCCQU",
+      "old_ticker": "BCCQ",
       "new_name": "Inflection Point Mach X Bleichroeder Corp.",
-      "new_ticker": "BCCQ",
+      "new_ticker": "IPXX",
       "change_type": "Name & Symbol Change",
       "date": "2026-11-25",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002128045&type=8-K"
@@ -457,7 +477,7 @@
     {
       "exchange": "NASDAQ",
       "old_name": "CSLM Digital Asset Acquisition Corp III, Ltd",
-      "old_ticker": "KOYN",
+      "old_ticker": "FDGXU",
       "new_name": "First Digital Acquisition Corp Ltd.",
       "new_ticker": "FDGX",
       "change_type": "Name & Symbol Change",
@@ -517,10 +537,10 @@
     {
       "exchange": "NASDAQ",
       "old_name": "CCH Holdings Ltd",
-      "old_ticker": "CCHH",
+      "old_ticker": "",
       "new_name": "Foodverse Holding Ltd",
       "new_ticker": "FDVS",
-      "change_type": "Name & Symbol Change",
+      "change_type": "Name Change",
       "date": "2026-11-03",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074123&type=8-K"
     },
@@ -1046,6 +1066,16 @@
     },
     {
       "exchange": "NASDAQ",
+      "old_name": "Archer SpinCo, Inc.",
+      "old_ticker": "AXMVV",
+      "new_name": "Axiom Solutions International, Inc.",
+      "new_ticker": "AXM",
+      "change_type": "Name & Symbol Change",
+      "date": "2026-09-15",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130999&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
       "old_name": "Sphere 3D Corp.",
       "old_ticker": "",
       "new_name": "DarkHorse Technologies Inc.",
@@ -1375,16 +1405,6 @@
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002000756&type=8-K"
     },
     {
-      "exchange": "NASDAQ",
-      "old_name": "Adlai Nortye Ltd.",
-      "old_ticker": "",
-      "new_name": "Adlai Nortye Group Ltd.",
-      "new_ticker": "ANL",
-      "change_type": "Name Change",
-      "date": "2026-08-19",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944552&type=8-K"
-    },
-    {
       "exchange": "NYSE",
       "old_name": "NYLI CBRE Global Infrastructure Megatrends Term Fund",
       "old_ticker": "",
@@ -1393,6 +1413,16 @@
       "change_type": "Name Change",
       "date": "2026-08-19",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001855066&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Adlai Nortye Ltd.",
+      "old_ticker": "",
+      "new_name": "Adlai Nortye Group Ltd.",
+      "new_ticker": "ANL",
+      "change_type": "Name Change",
+      "date": "2026-08-19",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944552&type=8-K"
     },
     {
       "exchange": "NASDAQ",
@@ -3066,16 +3096,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Capstone Green Energy Holdings, Inc.",
-      "old_ticker": "",
-      "new_name": "Capstone Energy Plus, Inc.",
-      "new_ticker": "CEPL",
-      "change_type": "Name Change",
-      "date": "2026-04-30",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009759&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "Viewbix Inc.",
       "old_ticker": "",
       "new_name": "QUANTUM X LABS INC.",
@@ -3083,6 +3103,16 @@
       "change_type": "Name Change",
       "date": "2026-04-30",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797542&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Capstone Green Energy Holdings, Inc.",
+      "old_ticker": "",
+      "new_name": "Capstone Energy Plus, Inc.",
+      "new_ticker": "CEPL",
+      "change_type": "Name Change",
+      "date": "2026-04-30",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009759&type=8-K"
     },
     {
       "exchange": "NYSE",
@@ -3463,6 +3493,16 @@
       "change_type": "Name & Symbol Change",
       "date": "2026-03-26",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001885408&type=8-K"
+    },
+    {
+      "exchange": "NYSE",
+      "old_name": "Solar SpinCo Inc.",
+      "old_ticker": "",
+      "new_name": "Trinzic, Inc.",
+      "new_ticker": "TZIC",
+      "change_type": "Name Change",
+      "date": "2026-03-26",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002101664&type=8-K"
     },
     {
       "exchange": "TSXV",
@@ -4746,16 +4786,6 @@
     },
     {
       "exchange": "NASDAQ",
-      "old_name": "Sunrise New Energy Co., Ltd.",
-      "old_ticker": "",
-      "new_name": "E-Power Inc.",
-      "new_ticker": "EPOW",
-      "change_type": "Name Change",
-      "date": "2026-01-07",
-      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
-    },
-    {
-      "exchange": "NASDAQ",
       "old_name": "FIBROGEN INC",
       "old_ticker": "",
       "new_name": "KYNTRA BIO, INC.",
@@ -4763,6 +4793,16 @@
       "change_type": "Name Change",
       "date": "2026-01-07",
       "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921299&type=8-K"
+    },
+    {
+      "exchange": "NASDAQ",
+      "old_name": "Sunrise New Energy Co., Ltd.",
+      "old_ticker": "",
+      "new_name": "E-Power Inc.",
+      "new_ticker": "EPOW",
+      "change_type": "Name Change",
+      "date": "2026-01-07",
+      "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780731&type=8-K"
     },
     {
       "exchange": "CSE",
